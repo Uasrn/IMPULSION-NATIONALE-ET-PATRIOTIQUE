@@ -2,1800 +2,465 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#071a35">
-  <meta name="description" content="Impulsion Nationale et Patriotique — Organisation indépendante dédiée à l'information, à la réflexion politique et au dialogue entre les différentes sensibilités de droite en France.">
-  <title>INP — Impulsion Nationale et Patriotique</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <style>
-    :root {
-      --navy: #071a35;
-      --navy-2: #0b2548;
-      --blue: #123d70;
-      --blue-light: #1d568f;
-      --blue-pale: #eaf1f9;
-      --white: #ffffff;
-      --red: #d63845;
-      --text: #172b45;
-      --muted: #9aacc2;
-      --line: rgba(255,255,255,.13);
-      --shadow: 0 25px 70px rgba(0,0,0,.2);
-      --radius: 22px;
-      --container: 1240px;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 95px;
-    }
-
-    body {
-      font-family: "DM Sans", sans-serif;
-      background: var(--navy);
-      color: var(--white);
-      overflow-x: hidden;
-    }
-
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: -1;
-      opacity: .16;
-      background:
-        radial-gradient(circle at 15% 20%, #24558a 0, transparent 35%),
-        radial-gradient(circle at 85% 70%, #163d6a 0, transparent 34%);
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    button {
-      font: inherit;
-    }
-
-    .container {
-      width: min(var(--container), calc(100% - 48px));
-      margin: auto;
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      color: #a9c5e5;
-    }
-
-    .eyebrow::before {
-      content: "";
-      width: 28px;
-      height: 2px;
-      background: var(--red);
-    }
-
-    .section-heading {
-      font-family: "Manrope", sans-serif;
-      font-size: clamp(42px, 7vw, 82px);
-      line-height: .98;
-      font-weight: 800;
-      letter-spacing: -4px;
-      text-transform: uppercase;
-    }
-
-    .section-intro {
-      max-width: 650px;
-      color: #bdcce0;
-      font-size: 16px;
-      line-height: 1.85;
-      margin-top: 24px;
-    }
-
-    .white-section .eyebrow {
-      color: var(--blue);
-    }
-
-    .white-section .section-heading {
-      color: var(--navy);
-    }
-
-    .white-section .section-intro {
-      color: #53677f;
-    }
-
-    /* BARRE DE PROGRESSION TRICOLORE */
-
-    .progress-track {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 5px;
-      z-index: 2000;
-      background: rgba(255,255,255,.12);
-    }
-
-    .progress-bar {
-      height: 100%;
-      width: 0%;
-      background: linear-gradient(
-        90deg,
-        #173e78 0%,
-        #ffffff 50%,
-        #df3445 100%
-      );
-      box-shadow: 0 0 14px rgba(255,255,255,.35);
-      transition: width .08s linear;
-    }
-
-    /* NAVIGATION */
-
-    .header {
-      position: fixed;
-      top: 5px;
-      left: 0;
-      width: 100%;
-      z-index: 1000;
-      background: rgba(5,20,42,.88);
-      backdrop-filter: blur(18px);
-      border-bottom: 1px solid rgba(255,255,255,.09);
-      transition: .3s ease;
-    }
-
-    .nav {
-      min-height: 82px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 30px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 13px;
-      flex-shrink: 0;
-    }
-
-    .brand img {
-      width: 49px;
-      height: 49px;
-      object-fit: contain;
-    }
-
-    .brand-name {
-      font-family: "Manrope", sans-serif;
-      font-size: 14px;
-      font-weight: 800;
-      line-height: 1.25;
-      letter-spacing: .5px;
-    }
-
-    .brand-name span {
-      display: block;
-      color: #9eb7d5;
-      font-size: 10px;
-      letter-spacing: 3px;
-      margin-top: 4px;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 25px;
-      list-style: none;
-    }
-
-    .nav-links a {
-      color: #d3deeb;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: .7px;
-      text-transform: uppercase;
-      transition: color .25s ease;
-      white-space: nowrap;
-    }
-
-    .nav-links a:hover {
-      color: #ffffff;
-    }
-
-    .nav-links .nav-contact {
-      background: var(--red);
-      color: white;
-      padding: 12px 17px;
-      border-radius: 4px;
-      transition: .25s ease;
-    }
-
-    .nav-links .nav-contact:hover {
-      background: #f04b59;
-      transform: translateY(-2px);
-    }
-
-    .menu-toggle {
-      display: none;
-      width: 44px;
-      height: 44px;
-      background: transparent;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      color: white;
-      font-size: 22px;
-      cursor: pointer;
-    }
-
-    /* ACCUEIL */
-
-    .hero {
-      min-height: 790px;
-      position: relative;
-      display: flex;
-      align-items: center;
-      padding: 155px 0 100px;
-      overflow: hidden;
-      background:
-        linear-gradient(110deg, rgba(5,18,38,.98), rgba(9,39,75,.9)),
-        var(--navy);
-    }
-
-    .hero::before {
-      content: "";
-      position: absolute;
-      width: 650px;
-      height: 650px;
-      right: -120px;
-      top: 80px;
-      border: 1px solid rgba(255,255,255,.08);
-      border-radius: 50%;
-      box-shadow:
-        0 0 0 65px rgba(255,255,255,.018),
-        0 0 0 130px rgba(255,255,255,.015);
-      animation: slowRotate 35s linear infinite;
-    }
-
-    .hero::after {
-      content: "";
-      position: absolute;
-      width: 420px;
-      height: 420px;
-      right: 0;
-      top: 190px;
-      border-radius: 50%;
-      background: rgba(35,90,145,.16);
-      filter: blur(80px);
-    }
-
-    .hero-grid {
-      position: relative;
-      z-index: 2;
-      display: grid;
-      grid-template-columns: 1.2fr .8fr;
-      align-items: center;
-      gap: 60px;
-    }
-
-    .hero-content {
-      max-width: 750px;
-    }
-
-    .hero-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      border: 1px solid rgba(255,255,255,.2);
-      padding: 10px 15px;
-      border-radius: 3px;
-      color: #d9e6f4;
-      font-size: 10px;
-      font-weight: 800;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      margin-bottom: 34px;
-    }
-
-    .hero-label span {
-      display: block;
-      width: 7px;
-      height: 7px;
-      background: var(--red);
-      border-radius: 50%;
-      box-shadow: 0 0 12px var(--red);
-    }
-
-    .hero h1 {
-      font-family: "Manrope", sans-serif;
-      font-size: clamp(48px, 7.3vw, 96px);
-      font-weight: 800;
-      letter-spacing: -5px;
-      line-height: .96;
-      text-transform: uppercase;
-      max-width: 850px;
-    }
-
-    .hero h1 .line-blue {
-      color: #8eb6e2;
-    }
-
-    .hero-description {
-      max-width: 570px;
-      color: #c0cee0;
-      font-size: 16px;
-      line-height: 1.9;
-      margin-top: 32px;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      margin-top: 38px;
-    }
-
-    .button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 14px;
-      padding: 16px 22px;
-      min-height: 54px;
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      transition: .3s ease;
-      border: 1px solid transparent;
-      cursor: pointer;
-    }
-
-    .button-primary {
-      background: var(--red);
-      color: white;
-    }
-
-    .button-primary:hover {
-      background: #f04b59;
-      transform: translateY(-4px);
-      box-shadow: 0 12px 28px rgba(214,56,69,.22);
-    }
-
-    .button-outline {
-      border-color: rgba(255,255,255,.3);
-      color: white;
-    }
-
-    .button-outline:hover {
-      background: white;
-      color: var(--navy);
-      transform: translateY(-4px);
-    }
-
-    .hero-visual {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      position: relative;
-      min-height: 440px;
-    }
-
-    .logo-orbit {
-      width: min(390px, 100%);
-      aspect-ratio: 1;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      position: relative;
-      animation: float 6s ease-in-out infinite;
-    }
-
-    .logo-orbit::before,
-    .logo-orbit::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border: 1px solid rgba(255,255,255,.18);
-      border-radius: 50%;
-    }
-
-    .logo-orbit::after {
-      inset: 24px;
-      border-color: rgba(255,255,255,.09);
-      animation: slowRotate 24s linear infinite reverse;
-    }
-
-    .logo-orbit img {
-      width: 88%;
-      height: 88%;
-      object-fit: contain;
-      filter: drop-shadow(0 20px 35px rgba(0,0,0,.35));
-      position: relative;
-      z-index: 2;
-    }
-
-    .orbit-dot {
-      position: absolute;
-      width: 13px;
-      height: 13px;
-      background: var(--red);
-      border: 3px solid var(--navy);
-      border-radius: 50%;
-      top: 45px;
-      right: 55px;
-      box-shadow: 0 0 20px rgba(214,56,69,.8);
-    }
-
-    .hero-bottom {
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      height: 6px;
-      background: linear-gradient(90deg, #173e78 0 33.33%, white 33.33% 66.66%, #df3445 66.66%);
-    }
-
-    /* L'INP */
-
-    .about {
-      padding: 125px 0;
-      background: #f5f8fc;
-      color: var(--navy);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .about::before {
-      content: "INP";
-      position: absolute;
-      right: -20px;
-      bottom: -100px;
-      font-family: "Manrope", sans-serif;
-      font-size: 350px;
-      font-weight: 800;
-      color: rgba(13,50,91,.035);
-      pointer-events: none;
-    }
-
-    .about-top {
-      position: relative;
-      z-index: 2;
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 30px;
-      margin-bottom: 65px;
-    }
-
-    .about-top .section-heading {
-      font-size: clamp(75px, 13vw, 155px);
-      color: var(--navy);
-      letter-spacing: -10px;
-    }
-
-    .about-top .section-intro {
-      max-width: 390px;
-      margin-bottom: 12px;
-    }
-
-    .about-list {
-      position: relative;
-      z-index: 2;
-      border-top: 1px solid #d5deea;
-    }
-
-    .about-item {
-      display: grid;
-      grid-template-columns: 90px 70px 1fr 50px;
-      align-items: center;
-      gap: 25px;
-      padding: 32px 10px;
-      border-bottom: 1px solid #d5deea;
-      transition: .3s ease;
-    }
-
-    .about-item:hover {
-      padding-left: 25px;
-      background: white;
-    }
-
-    .about-number {
-      color: #8b9bb0;
-      font-size: 13px;
-      font-weight: 800;
-      letter-spacing: 2px;
-    }
-
-    .about-arrow {
-      width: 54px;
-      height: 54px;
-      display: grid;
-      place-items: center;
-      border: 1px solid #cbd6e4;
-      border-radius: 50%;
-      color: var(--blue);
-      font-size: 24px;
-      transition: .3s ease;
-    }
-
-    .about-item:hover .about-arrow {
-      color: white;
-      background: var(--blue);
-      border-color: var(--blue);
-      transform: rotate(45deg);
-    }
-
-    .about-item h3 {
-      font-family: "Manrope", sans-serif;
-      font-size: clamp(20px, 3vw, 30px);
-      font-weight: 800;
-      color: var(--navy);
-      text-transform: uppercase;
-      margin-bottom: 7px;
-    }
-
-    .about-item p {
-      max-width: 680px;
-      color: #64758b;
-      font-size: 14px;
-      line-height: 1.8;
-    }
-
-    .about-link {
-      color: var(--blue);
-      font-size: 28px;
-      transition: .3s ease;
-    }
-
-    .about-item:hover .about-link {
-      transform: translateX(6px);
-    }
-
-    /* ORGANISATION */
-
-    .organisation {
-      padding: 125px 0;
-      background: var(--navy-2);
-      position: relative;
-    }
-
-    .organisation-layout {
-      display: grid;
-      grid-template-columns: .9fr 1.1fr;
-      gap: 90px;
-      align-items: start;
-    }
-
-    .organisation-card {
-      margin-top: 20px;
-      padding: 40px;
-      border: 1px solid rgba(255,255,255,.14);
-      background: rgba(255,255,255,.045);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .organisation-card::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 0;
-      height: 4px;
-      width: 100%;
-      background: linear-gradient(90deg, #173e78, white, #df3445);
-    }
-
-    .organisation-card h3 {
-      font-family: "Manrope", sans-serif;
-      font-size: 27px;
-      text-transform: uppercase;
-      margin-bottom: 18px;
-    }
-
-    .organisation-card p {
-      color: #bac9dc;
-      font-size: 14px;
-      line-height: 1.9;
-    }
-
-    .organisation-points {
-      margin-top: 30px;
-      display: grid;
-      gap: 13px;
-    }
-
-    .organisation-point {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      padding: 17px;
-      border: 1px solid rgba(255,255,255,.1);
-      color: #dce7f3;
-      font-size: 13px;
-      font-weight: 600;
-    }
-
-    .organisation-point span {
-      width: 8px;
-      height: 8px;
-      flex-shrink: 0;
-      background: var(--red);
-      border-radius: 50%;
-    }
-
-    /* INP MEDIA */
-
-    .media {
-      padding: 125px 0;
-      background: #eaf1f9;
-      color: var(--navy);
-    }
-
-    .media-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 30px;
-      margin-bottom: 55px;
-    }
-
-    .media-header .section-heading {
-      font-size: clamp(48px, 8vw, 94px);
-    }
-
-    .media-header p {
-      max-width: 370px;
-      color: #5b6d83;
-      font-size: 14px;
-      line-height: 1.8;
-    }
-
-    .media-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-
-    .media-card {
-      min-height: 350px;
-      padding: 32px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      background: white;
-      border: 1px solid #dbe4ef;
-      position: relative;
-      overflow: hidden;
-      transition: .35s ease;
-    }
-
-    .media-card:hover {
-      transform: translateY(-9px);
-      box-shadow: 0 20px 45px rgba(8,31,59,.12);
-    }
-
-    .media-card::after {
-      content: "";
-      position: absolute;
-      width: 180px;
-      height: 180px;
-      right: -65px;
-      top: -65px;
-      border: 1px solid rgba(18,61,112,.12);
-      border-radius: 50%;
-      box-shadow: 0 0 0 22px rgba(18,61,112,.035);
-    }
-
-    .media-index {
-      font-size: 12px;
-      font-weight: 800;
-      color: #8293a9;
-      letter-spacing: 2px;
-    }
-
-    .media-icon {
-      width: 58px;
-      height: 58px;
-      display: grid;
-      place-items: center;
-      background: var(--blue-pale);
-      color: var(--blue);
-      font-size: 25px;
-      border-radius: 50%;
-      margin-bottom: 30px;
-    }
-
-    .media-card h3 {
-      font-family: "Manrope", sans-serif;
-      font-size: 26px;
-      font-weight: 800;
-      text-transform: uppercase;
-      margin-bottom: 12px;
-    }
-
-    .media-card p {
-      color: #64758b;
-      font-size: 13px;
-      line-height: 1.8;
-    }
-
-    .media-arrow {
-      margin-top: 28px;
-      font-size: 27px;
-      color: var(--red);
-      transition: .3s ease;
-    }
-
-    .media-card:hover .media-arrow {
-      transform: translateX(9px);
-    }
-
-    /* INP COMMUNICATION */
-
-    .communication {
-      padding: 125px 0;
-      background: #0a2141;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .communication::after {
-      content: "";
-      position: absolute;
-      width: 400px;
-      height: 400px;
-      right: -160px;
-      bottom: -180px;
-      border: 1px solid rgba(255,255,255,.08);
-      border-radius: 50%;
-      box-shadow: 0 0 0 55px rgba(255,255,255,.025);
-    }
-
-    .communication-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 20px;
-      margin-top: 55px;
-    }
-
-    .communication-box {
-      min-height: 190px;
-      border: 1px solid rgba(255,255,255,.13);
-      padding: 30px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      background: rgba(255,255,255,.035);
-      transition: .3s ease;
-    }
-
-    .communication-box:hover {
-      background: rgba(255,255,255,.09);
-      border-color: rgba(255,255,255,.35);
-      transform: translateY(-5px);
-    }
-
-    .communication-box span {
-      color: #9bb7d7;
-      font-size: 11px;
-      letter-spacing: 2px;
-      font-weight: 800;
-    }
-
-    .communication-box h3 {
-      font-family: "Manrope", sans-serif;
-      font-size: 26px;
-      text-transform: uppercase;
-      margin-top: 24px;
-    }
-
-    .communication-box p {
-      color: #b7c8dc;
-      font-size: 13px;
-      line-height: 1.8;
-      margin-top: 10px;
-    }
-
-    /* NOUS CONTACTER */
-
-    .contact {
-      padding: 125px 0;
-      background: white;
-      color: var(--navy);
-    }
-
-    .contact .section-heading {
-      font-size: clamp(44px, 7vw, 82px);
-    }
-
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 15px;
-      margin-top: 55px;
-    }
-
-    .contact-card {
-      min-height: 230px;
-      padding: 27px 22px;
-      border: 1px solid #dce4ee;
-      background: #f7f9fc;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: .3s ease;
-    }
-
-    .contact-card:hover {
-      background: var(--navy);
-      color: white;
-      transform: translateY(-7px);
-      box-shadow: var(--shadow);
-    }
-
-    .contact-symbol {
-      width: 47px;
-      height: 47px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      background: #e5edf7;
-      color: var(--blue);
-      font-size: 19px;
-      font-weight: 800;
-      transition: .3s ease;
-    }
-
-    .contact-card:hover .contact-symbol {
-      background: rgba(255,255,255,.14);
-      color: white;
-    }
-
-    .contact-card h3 {
-      font-family: "Manrope", sans-serif;
-      font-size: 18px;
-      font-weight: 800;
-      letter-spacing: .5px;
-    }
-
-    .contact-card p {
-      font-size: 12px;
-      color: #75859a;
-      margin-top: 8px;
-    }
-
-    .contact-card:hover p {
-      color: #b9c9dc;
-    }
-
-    .contact-card .contact-arrow {
-      font-size: 23px;
-      align-self: flex-end;
-      color: var(--red);
-    }
-
-    /* ENGAGEMENT / 2027 */
-
-    .engagement {
-      padding: 130px 0;
-      position: relative;
-      overflow: hidden;
-      background:
-        linear-gradient(115deg, rgba(5,20,42,.98), rgba(13,55,98,.94));
-    }
-
-    .engagement::before {
-      content: "2027";
-      position: absolute;
-      right: -30px;
-      bottom: -115px;
-      font-family: "Manrope", sans-serif;
-      font-size: clamp(180px, 28vw, 390px);
-      font-weight: 800;
-      line-height: 1;
-      color: rgba(255,255,255,.035);
-      pointer-events: none;
-    }
-
-    .engagement-content {
-      position: relative;
-      z-index: 2;
-      max-width: 850px;
-    }
-
-    .engagement h2 {
-      font-family: "Manrope", sans-serif;
-      font-size: clamp(43px, 7.5vw, 91px);
-      font-weight: 800;
-      line-height: .98;
-      letter-spacing: -4px;
-      text-transform: uppercase;
-      margin-top: 25px;
-    }
-
-    .engagement h2 span {
-      color: #8eb6e2;
-    }
-
-    .engagement p {
-      max-width: 650px;
-      margin-top: 30px;
-      color: #c4d2e3;
-      font-size: 15px;
-      line-height: 1.9;
-    }
-
-    .engagement-note {
-      margin-top: 35px;
-      padding: 22px 25px;
-      border-left: 3px solid var(--red);
-      background: rgba(255,255,255,.06);
-      color: #d8e4f1;
-      font-size: 13px;
-      line-height: 1.8;
-    }
-
-    /* FOOTER */
-
-    .footer {
-      padding: 60px 0 25px;
-      background: #041226;
-      border-top: 1px solid rgba(255,255,255,.1);
-    }
-
-    .footer-main {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 30px;
-      padding-bottom: 45px;
-    }
-
-    .footer-brand {
-      display: flex;
-      align-items: center;
-      gap: 17px;
-    }
-
-    .footer-brand img {
-      width: 65px;
-      height: 65px;
-      object-fit: contain;
-    }
-
-    .footer-brand strong {
-      display: block;
-      font-family: "Manrope", sans-serif;
-      font-size: 14px;
-      letter-spacing: .5px;
-    }
-
-    .footer-brand span {
-      display: block;
-      color: #8da6c3;
-      font-size: 10px;
-      letter-spacing: 3px;
-      margin-top: 5px;
-    }
-
-    .footer-motto {
-      color: #b3c4d9;
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 3px;
-    }
-
-    .footer-bottom {
-      padding-top: 23px;
-      border-top: 1px solid rgba(255,255,255,.1);
-      display: flex;
-      justify-content: space-between;
-      gap: 20px;
-      color: #8095af;
-      font-size: 11px;
-    }
-
-    .footer-bottom a:hover {
-      color: white;
-    }
-
-    /* ANIMATIONS AU DÉFILEMENT */
-
-    .reveal {
-      opacity: 0;
-      transform: translateY(35px);
-      transition: opacity .8s ease, transform .8s ease;
-    }
-
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .delay-1 { transition-delay: .12s; }
-    .delay-2 { transition-delay: .24s; }
-    .delay-3 { transition-delay: .36s; }
-
-    @keyframes float {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-17px); }
-    }
-
-    @keyframes slowRotate {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-
-    /* RESPONSIVE */
-
-    @media (max-width: 1050px) {
-      .nav-links {
-        gap: 14px;
-      }
-
-      .nav-links a {
-        font-size: 9px;
-      }
-
-      .brand-name {
-        font-size: 12px;
-      }
-
-      .hero-grid {
-        gap: 25px;
-      }
-
-      .organisation-layout {
-        gap: 40px;
-      }
-    }
-
-    @media (max-width: 820px) {
-      .menu-toggle {
-        display: block;
-      }
-
-      .nav {
-        min-height: 72px;
-      }
-
-      .nav-links {
-        position: absolute;
-        top: 72px;
-        left: 0;
-        right: 0;
-        display: none;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0;
-        padding: 12px 24px 24px;
-        background: #071a35;
-        border-bottom: 1px solid var(--line);
-      }
-
-      .nav-links.open {
-        display: flex;
-      }
-
-      .nav-links li a {
-        display: block;
-        padding: 15px 5px;
-        font-size: 11px;
-        border-bottom: 1px solid rgba(255,255,255,.08);
-      }
-
-      .nav-links .nav-contact {
-        margin-top: 12px;
-        text-align: center;
-      }
-
-      .hero {
-        min-height: auto;
-        padding: 145px 0 90px;
-      }
-
-      .hero-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .hero-content {
-        text-align: center;
-        margin: auto;
-      }
-
-      .hero-description {
-        margin-left: auto;
-        margin-right: auto;
-      }
-
-      .hero-actions {
-        justify-content: center;
-      }
-
-      .hero-visual {
-        min-height: 330px;
-      }
-
-      .logo-orbit {
-        width: 300px;
-      }
-
-      .about-top,
-      .media-header {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-
-      .about-top .section-intro {
-        max-width: 600px;
-      }
-
-      .organisation-layout {
-        grid-template-columns: 1fr;
-      }
-
-      .media-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .contact-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
-
-    @media (max-width: 560px) {
-      .container {
-        width: min(100% - 34px, var(--container));
-      }
-
-      .hero h1 {
-        font-size: clamp(43px, 13vw, 66px);
-        letter-spacing: -3px;
-      }
-
-      .hero-description {
-        font-size: 14px;
-      }
-
-      .section-heading {
-        letter-spacing: -2px;
-      }
-
-      .about,
-      .organisation,
-      .media,
-      .communication,
-      .contact,
-      .engagement {
-        padding: 85px 0;
-      }
-
-      .about-top .section-heading {
-        font-size: 90px;
-        letter-spacing: -6px;
-      }
-
-      .about-item {
-        grid-template-columns: 35px 48px 1fr;
-        gap: 12px;
-        padding: 24px 0;
-      }
-
-      .about-arrow {
-        width: 43px;
-        height: 43px;
-        font-size: 20px;
-      }
-
-      .about-link {
-        display: none;
-      }
-
-      .about-item h3 {
-        font-size: 18px;
-      }
-
-      .about-item p {
-        font-size: 12px;
-      }
-
-      .organisation-card {
-        padding: 27px;
-      }
-
-      .media-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .media-card {
-        min-height: 280px;
-      }
-
-      .communication-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .contact-grid {
-        grid-template-columns: 1fr 1fr;
-        gap: 10px;
-      }
-
-      .contact-card {
-        min-height: 190px;
-        padding: 19px 15px;
-      }
-
-      .contact-card h3 {
-        font-size: 15px;
-      }
-
-      .footer-main,
-      .footer-bottom {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-
-      .footer-motto {
-        font-size: 10px;
-      }
-
-      .engagement h2 {
-        letter-spacing: -2px;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *,
-      *::before,
-      *::after {
-        scroll-behavior: auto !important;
-        animation-duration: .01ms !important;
-        transition-duration: .01ms !important;
-      }
-
-      .reveal {
-        opacity: 1;
-        transform: none;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071a35">
+<meta name="description" content="Impulsion Nationale et Patriotique — Information, réflexion et dialogue politique.">
+<title>INP — Impulsion Nationale et Patriotique</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--navy:#071a35;--navy2:#0b2548;--blue:#123d70;
+--light:#eaf1f9;--red:#d63845;--white:#fff;
+--text:#172b45;--muted:#71839a;--line:#dce4ee;
+--container:1240px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:95px}
+body{font-family:"DM Sans",sans-serif;background:var(--navy);color:white;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.container{width:min(var(--container),calc(100% - 48px));margin:auto}
+.eyebrow{display:inline-flex;gap:12px;align-items:center;color:#a9c5e5;font-size:11px;font-weight:800;letter-spacing:3px;text-transform:uppercase}
+.eyebrow:before{content:"";width:28px;height:2px;background:var(--red)}
+.heading{font-family:Manrope,sans-serif;font-size:clamp(42px,7vw,82px);line-height:.98;font-weight:800;letter-spacing:-4px;text-transform:uppercase}
+.intro{max-width:650px;color:#bdcce0;font-size:15px;line-height:1.9;margin-top:24px}
+.white-section{background:#f5f8fc;color:var(--navy)}
+.white-section .eyebrow{color:var(--blue)}
+.white-section .heading{color:var(--navy)}
+.white-section .intro{color:#53677f}
+.progress-track{position:fixed;top:0;left:0;width:100%;height:5px;z-index:2000;background:#ffffff20}
+.progress-bar{height:100%;width:0;background:linear-gradient(90deg,#173e78,white,#df3445)}
+.header{position:fixed;top:5px;left:0;width:100%;z-index:1000;background:#05142aeb;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff17}
+.nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.brand{display:flex;align-items:center;gap:13px;flex-shrink:0}
+.brand img{width:49px;height:49px;object-fit:contain}
+.brand-name{font-family:Manrope,sans-serif;font-size:13px;font-weight:800;line-height:1.3}
+.brand-name span{display:block;color:#9eb7d5;font-size:10px;letter-spacing:3px;margin-top:4px}
+.nav-links{display:flex;align-items:center;gap:22px;list-style:none}
+.nav-links a{color:#d3deeb;font-size:10px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;white-space:nowrap}
+.nav-links a:hover{color:white}
+.nav-contact{background:var(--red);padding:12px 16px;border-radius:3px}
+.menu-toggle{display:none;background:none;border:1px solid #ffffff30;color:white;padding:9px 13px;border-radius:6px;font-size:21px}
+.hero{min-height:780px;display:flex;align-items:center;position:relative;padding:150px 0 100px;overflow:hidden;background:linear-gradient(110deg,#051226,#09274b)}
+.hero:before{content:"";position:absolute;width:650px;height:650px;right:-120px;top:80px;border:1px solid #ffffff15;border-radius:50%;box-shadow:0 0 0 65px #ffffff05,0 0 0 130px #ffffff04;animation:rotate 35s linear infinite}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:60px}
+.hero-label{display:inline-flex;align-items:center;gap:12px;border:1px solid #ffffff35;padding:10px 15px;font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:34px}
+.hero-label span{width:7px;height:7px;background:var(--red);border-radius:50%}
+.hero h1{font-family:Manrope,sans-serif;font-size:clamp(48px,7.3vw,96px);font-weight:800;letter-spacing:-5px;line-height:.96;text-transform:uppercase}
+.hero h1 span{display:block;color:#8eb6e2}
+.hero-description{max-width:570px;color:#c0cee0;font-size:16px;line-height:1.9;margin-top:32px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
+.button{display:inline-flex;align-items:center;gap:14px;padding:16px 22px;min-height:54px;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;border:1px solid transparent;transition:.3s}
+.button-primary{background:var(--red)}
+.button-outline{border-color:#ffffff55}
+.button:hover{transform:translateY(-4px)}
+.hero-visual{display:flex;justify-content:center;align-items:center;min-height:420px}
+.logo-orbit{width:min(390px,100%);aspect-ratio:1;display:grid;place-items:center;position:relative;animation:float 6s ease-in-out infinite}
+.logo-orbit:before,.logo-orbit:after{content:"";position:absolute;inset:0;border:1px solid #ffffff30;border-radius:50%}
+.logo-orbit:after{inset:24px;border-color:#ffffff18}
+.logo-orbit img{width:88%;height:88%;object-fit:contain;filter:drop-shadow(0 20px 35px #0006)}
+.hero-bottom{position:absolute;bottom:0;width:100%;height:6px;background:linear-gradient(90deg,#173e78 33.33%,white 33.33% 66.66%,#df3445 66.66%)}
+section:not(.hero){padding:115px 0}
+.about-top,.media-header{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:60px}
+.about-top .heading{font-size:clamp(75px,13vw,150px);letter-spacing:-9px}
+.about-top .intro,.media-header p{max-width:390px;color:#53677f;font-size:14px;line-height:1.9}
+.about-list{border-top:1px solid #d5deea}
+.about-item{display:grid;grid-template-columns:70px 60px 1fr 30px;align-items:center;gap:22px;padding:30px 10px;border-bottom:1px solid #d5deea;transition:.3s}
+.about-item:hover{background:white;padding-left:22px}
+.about-number{color:#8999ad;font-size:13px;font-weight:800}
+.about-arrow{width:48px;height:48px;display:grid;place-items:center;border:1px solid #cbd6e4;border-radius:50%;color:var(--blue);font-size:22px}
+.about-item h3,.organisation-card h3,.media-card h3,.communication-box h3{font-family:Manrope,sans-serif;font-weight:800;text-transform:uppercase}
+.about-item h3{font-size:25px;margin-bottom:7px}
+.about-item p{max-width:680px;color:#64758b;font-size:13px;line-height:1.8}
+.organisation{background:var(--navy2)}
+.organisation-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px}
+.organisation-card{padding:40px;border:1px solid #ffffff25;background:#ffffff09;position:relative}
+.organisation-card:before{content:"";position:absolute;top:0;left:0;width:100%;height:4px;background:linear-gradient(90deg,#173e78,white,#df3445)}
+.organisation-card h3{font-size:27px;margin-bottom:18px}
+.organisation-card p{color:#bac9dc;font-size:14px;line-height:1.9}
+.organisation-points{display:grid;gap:13px;margin-top:28px}
+.organisation-point{padding:16px;border:1px solid #ffffff19;color:#dce7f3;font-size:13px}
+.organisation-point:before{content:"";display:inline-block;width:8px;height:8px;margin-right:13px;background:var(--red);border-radius:50%}
+.media{background:#eaf1f9;color:var(--navy)}
+.media-header .heading{font-size:clamp(48px,8vw,94px)}
+.media-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.media-card{min-height:330px;padding:30px;background:white;border:1px solid #dbe4ef;display:flex;flex-direction:column;justify-content:space-between;transition:.3s}
+.media-card:hover{transform:translateY(-8px);box-shadow:0 20px 45px #081f3b1f}
+.media-index{font-size:11px;font-weight:800;color:#8293a9;letter-spacing:2px}
+.media-icon{width:55px;height:55px;display:grid;place-items:center;background:#eaf1f9;color:var(--blue);font-size:24px;border-radius:50%;margin-bottom:25px}
+.media-card h3{font-size:25px;margin-bottom:12px}
+.media-card p{color:#64758b;font-size:13px;line-height:1.8}
+.media-arrow{margin-top:24px;font-size:26px;color:var(--red)}
+/* ESPACE ACTUALITES */
+.news-section{background:#f5f8fc;color:var(--navy);padding:100px 0}
+.news-top{display:flex;justify-content:space-between;align-items:flex-end;gap:25px;margin-bottom:35px}
+.news-top p{color:#61748c;font-size:13px;line-height:1.8;max-width:470px}
+.news-status{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:15px 18px;background:white;border:1px solid #dce4ee;color:#61748c;font-size:12px;margin-bottom:24px}
+.news-status strong{color:var(--blue)}
+.news-tabs{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:30px}
+.news-tab{border:1px solid #cbd6e4;background:white;color:#274361;padding:12px 17px;font-size:11px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;transition:.2s}
+.news-tab:hover,.news-tab.active{background:var(--navy);border-color:var(--navy);color:white}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.news-card{background:white;border:1px solid #dce4ee;padding:24px;min-height:250px;display:flex;flex-direction:column;transition:.25s}
+.news-card:hover{transform:translateY(-5px);box-shadow:0 15px 35px #071a3514}
+.news-meta{display:flex;justify-content:space-between;gap:10px;color:#8293a9;font-size:10px;font-weight:700}
+.news-category{color:#b32c3b;text-transform:uppercase;letter-spacing:1px}
+.news-card h3{font-family:Manrope,sans-serif;font-size:18px;line-height:1.4;margin:20px 0 12px;color:var(--navy)}
+.news-card p{font-size:12px;line-height:1.8;color:#64758b}
+.news-source{margin-top:auto;padding-top:20px;display:flex;justify-content:space-between;align-items:center;gap:10px;color:#71839a;font-size:11px}
+.news-link{font-weight:800;color:var(--blue)}
+.news-link:hover{color:var(--red)}
+.news-message{grid-column:1/-1;background:white;border:1px solid #dce4ee;padding:35px;color:#61748c;text-align:center;line-height:1.8}
+.news-load{display:flex;justify-content:center;margin-top:28px}
+.news-load button{background:var(--navy);color:white;border:0;padding:13px 22px;font-size:11px;font-weight:800;text-transform:uppercase}
+.communication{background:#0a2141}
+.communication-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:50px}
+.communication-box{min-height:180px;padding:30px;border:1px solid #ffffff25;background:#ffffff09;display:flex;flex-direction:column;justify-content:space-between}
+.communication-box span{color:#9bb7d7;font-size:11px;letter-spacing:2px;font-weight:800}
+.communication-box h3{font-size:25px;margin-top:20px}
+.communication-box p{color:#b7c8dc;font-size:13px;line-height:1.8;margin-top:10px}
+.contact{background:white;color:var(--navy)}
+.contact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:50px}
+.contact-card{min-height:210px;padding:25px;border:1px solid #dce4ee;background:#f7f9fc;display:flex;flex-direction:column;justify-content:space-between;transition:.3s}
+.contact-card:hover{background:var(--navy);color:white;transform:translateY(-6px)}
+.contact-symbol{width:45px;height:45px;border-radius:50%;display:grid;place-items:center;background:#e5edf7;color:var(--blue);font-size:19px;font-weight:800}
+.contact-card h3{font-family:Manrope,sans-serif;font-size:17px}
+.contact-card p{font-size:12px;color:#75859a;margin-top:7px}
+.contact-arrow{font-size:22px;color:var(--red);align-self:flex-end}
+.engagement{background:linear-gradient(115deg,#05142a,#0d3762);position:relative;overflow:hidden}
+.engagement-content{max-width:850px}
+.engagement h2{font-family:Manrope,sans-serif;font-size:clamp(43px,7.5vw,91px);line-height:.98;letter-spacing:-4px;margin-top:25px}
+.engagement h2 span{color:#8eb6e2}
+.engagement p{max-width:650px;margin-top:30px;color:#c4d2e3;font-size:15px;line-height:1.9}
+.engagement-note{margin-top:30px;padding:22px;border-left:3px solid var(--red);background:#ffffff0f;color:#d8e4f1;font-size:13px;line-height:1.8}
+.footer{padding:55px 0 25px;background:#041226;border-top:1px solid #ffffff20}
+.footer-main{display:flex;align-items:center;justify-content:space-between;gap:25px;padding-bottom:40px}
+.footer-brand{display:flex;align-items:center;gap:16px}
+.footer-brand img{width:60px;height:60px;object-fit:contain}
+.footer-brand strong{font-family:Manrope,sans-serif;font-size:13px}
+.footer-brand span{display:block;color:#8da6c3;font-size:10px;letter-spacing:3px;margin-top:5px}
+.footer-motto{color:#b3c4d9;font-size:11px;font-weight:800;letter-spacing:3px}
+.footer-bottom{padding-top:22px;border-top:1px solid #ffffff20;display:flex;justify-content:space-between;gap:20px;color:#8095af;font-size:11px}
+.reveal{opacity:0;transform:translateY(25px);transition:.7s}
+.reveal.visible{opacity:1;transform:none}
+@keyframes float{50%{transform:translateY(-17px)}}
+@keyframes rotate{to{transform:rotate(360deg)}}
+@media(max-width:1050px){.nav-links{gap:12px}.nav-links a{font-size:9px}.hero-grid{gap:25px}}
+@media(max-width:820px){
+.menu-toggle{display:block}.nav{min-height:72px}
+.nav-links{display:none;position:absolute;top:72px;left:0;right:0;background:#071a35;flex-direction:column;align-items:stretch;padding:12px 24px 24px;gap:0}
+.nav-links.open{display:flex}.nav-links a{display:block;padding:14px 5px;border-bottom:1px solid #ffffff15;font-size:11px}
+.hero{min-height:auto;padding:145px 0 80px}.hero-grid{grid-template-columns:1fr}.hero-content{text-align:center}.hero-description{margin-left:auto;margin-right:auto}.hero-actions{justify-content:center}.hero-visual{min-height:320px}.logo-orbit{width:290px}
+.about-top,.media-header,.news-top{flex-direction:column;align-items:flex-start}
+.organisation-layout{grid-template-columns:1fr;gap:35px}.media-grid,.news-grid{grid-template-columns:1fr 1fr}.contact-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){
+.container{width:calc(100% - 34px)}section:not(.hero){padding:80px 0}
+.hero h1{font-size:clamp(42px,12vw,65px);letter-spacing:-3px}
+.about-top .heading{font-size:90px;letter-spacing:-6px}
+.about-item{grid-template-columns:30px 42px 1fr;gap:10px;padding:22px 0}.about-item h3{font-size:17px}.about-item p{font-size:12px}
+.organisation-card{padding:25px}.media-grid,.news-grid,.communication-grid{grid-template-columns:1fr}
+.media-card{min-height:260px}.contact-grid{gap:9px}.contact-card{min-height:175px;padding:17px}.contact-card h3{font-size:14px}
+.footer-main,.footer-bottom{flex-direction:column;align-items:flex-start}.footer-motto{font-size:10px}
+.news-tabs{display:grid;grid-template-columns:1fr 1fr}.news-tab{padding:12px 8px;font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
 </head>
 
 <body>
-
-  <div class="progress-track">
-    <div class="progress-bar" id="progressBar"></div>
-  </div>
-
-  <header class="header">
-    <div class="container nav">
-
-      <a href="#accueil" class="brand">
-        <img src="Gemini_Generated_Image_adb42cc1c9cba961.png" alt="Logo INP">
-        <div class="brand-name">
-          IMPULSION NATIONALE
-          <span>ET PATRIOTIQUE</span>
-        </div>
-      </a>
-
-      <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">
-        ☰
-      </button>
-
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#accueil">Accueil</a></li>
-        <li><a href="#inp">L'INP</a></li>
-        <li><a href="#organisation">Organisation</a></li>
-        <li><a href="#media">INP Média</a></li>
-        <li><a href="#communication">Communication</a></li>
-        <li><a href="#engagement">2027</a></li>
-        <li><a href="#contact" class="nav-contact">Nous contacter</a></li>
-      </ul>
-
-    </div>
-  </header>
-
-  <main>
-
-    <!-- ACCUEIL -->
-
-    <section class="hero" id="accueil">
-      <div class="container hero-grid">
-
-        <div class="hero-content">
-          <div class="hero-label reveal">
-            <span></span>
-            Organisation indépendante
-          </div>
-
-          <h1 class="reveal delay-1">
-            IMPULSION
-            <span class="line-blue">NATIONALE</span>
-            ET PATRIOTIQUE
-          </h1>
-
-          <p class="hero-description reveal delay-2">
-            Une organisation indépendante dédiée à l'information,
-            à la réflexion politique et au dialogue entre les différentes
-            sensibilités de droite en France.
-          </p>
-
-          <div class="hero-actions reveal delay-3">
-            <a href="#inp" class="button button-primary">
-              Découvrir l'INP <span>→</span>
-            </a>
-            <a href="#media" class="button button-outline">
-              Explorer INP Média <span>↗</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="hero-visual reveal delay-2">
-          <div class="logo-orbit">
-            <img src="Gemini_Generated_Image_adb42cc1c9cba961.png" alt="Emblème de l'INP">
-            <span class="orbit-dot"></span>
-          </div>
-        </div>
-
-      </div>
-      <div class="hero-bottom"></div>
-    </section>
-
-    <!-- L'INP -->
-
-    <section class="about white-section" id="inp">
-      <div class="container">
-
-        <div class="about-top reveal">
-          <div>
-            <span class="eyebrow">Présentation</span>
-            <h2 class="section-heading">L'INP</h2>
-          </div>
-
-          <p class="section-intro">
-            Impulsion Nationale et Patriotique est un espace indépendant
-            d'information, de réflexion et de dialogue consacré aux
-            différentes sensibilités de droite en France.
-          </p>
-        </div>
-
-        <div class="about-list">
-
-          <article class="about-item reveal">
-            <span class="about-number">01</span>
-            <span class="about-arrow">↗</span>
-            <div>
-              <h3>Qui sommes-nous ?</h3>
-              <p>
-                Une organisation indépendante qui souhaite favoriser
-                la connaissance des idées, des courants et des débats
-                qui traversent la vie politique française.
-              </p>
-            </div>
-            <span class="about-link">→</span>
-          </article>
-
-          <article class="about-item reveal">
-            <span class="about-number">02</span>
-            <span class="about-arrow">↗</span>
-            <div>
-              <h3>Notre démarche</h3>
-              <p>
-                Informer, présenter différentes sensibilités et créer
-                un espace de dialogue dans lequel les idées peuvent
-                être étudiées et confrontées.
-              </p>
-            </div>
-            <span class="about-link">→</span>
-          </article>
-
-          <article class="about-item reveal">
-            <span class="about-number">03</span>
-            <span class="about-arrow">↗</span>
-            <div>
-              <h3>Notre identité</h3>
-              <p>
-                Une démarche indépendante, tournée vers l'information,
-                la réflexion et la compréhension des enjeux institutionnels
-                et politiques contemporains.
-              </p>
-            </div>
-            <span class="about-link">→</span>
-          </article>
-
-          <article class="about-item reveal">
-            <span class="about-number">04</span>
-            <span class="about-arrow">↗</span>
-            <div>
-              <h3>Notre horizon</h3>
-              <p>
-                Observer les débats politiques à l'approche de 2027
-                et étudier les possibilités de dialogue entre les
-                différentes sensibilités de droite.
-              </p>
-            </div>
-            <span class="about-link">→</span>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ORGANISATION -->
-
-    <section class="organisation" id="organisation">
-      <div class="container organisation-layout">
-
-        <div class="reveal">
-          <span class="eyebrow">Structure et fonctionnement</span>
-          <h2 class="section-heading">Organisation</h2>
-          <p class="section-intro">
-            Découvrez la structure de l'INP, son fonctionnement,
-            ses responsabilités et les différentes activités qui
-            composent son organisation.
-          </p>
-        </div>
-
-        <div class="reveal delay-1">
-          <div class="organisation-card">
-            <h3>Une structure indépendante</h3>
-            <p>
-              L'INP s'organise autour d'une direction et de plusieurs
-              activités complémentaires. Cette rubrique a vocation
-              à présenter son organisation et ses modalités de fonctionnement.
-            </p>
-
-            <div class="organisation-points">
-              <div class="organisation-point">
-                <span></span>
-                Direction et responsabilités
-              </div>
-              <div class="organisation-point">
-                <span></span>
-                Fonctionnement de l'organisation
-              </div>
-              <div class="organisation-point">
-                <span></span>
-                Activités et communication
-              </div>
-              <div class="organisation-point">
-                <span></span>
-                Dialogue et relations extérieures
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- INP MEDIA -->
-
-    <section class="media white-section" id="media">
-      <div class="container">
-
-        <div class="media-header reveal">
-          <div>
-            <span class="eyebrow">Information et contenus</span>
-            <h2 class="section-heading">INP MÉDIA</h2>
-          </div>
-
-          <p>
-            Un espace consacré à l'information, aux publications
-            et aux contenus audiovisuels autour de la vie politique
-            et des débats publics.
-          </p>
-        </div>
-
-        <div class="media-grid">
-
-          <a href="#articles" class="media-card reveal">
-            <div>
-              <span class="media-index">01 / PUBLICATIONS</span>
-            </div>
-            <div>
-              <div class="media-icon">▤</div>
-              <h3>INP ARTICLES</h3>
-              <p>
-                Retrouvez les articles, textes, dossiers et publications
-                proposés par l'INP.
-              </p>
-              <div class="media-arrow">→</div>
-            </div>
-          </a>
-
-          <a href="#actualites" class="media-card reveal delay-1">
-            <div>
-              <span class="media-index">02 / INFORMATION</span>
-            </div>
-            <div>
-              <div class="media-icon">◷</div>
-              <h3>INP ACTUALITÉS</h3>
-              <p>
-                Suivez les informations et les événements qui marquent
-                l'actualité politique et institutionnelle.
-              </p>
-              <div class="media-arrow">→</div>
-            </div>
-          </a>
-
-          <a href="#videos" class="media-card reveal delay-2">
-            <div>
-              <span class="media-index">03 / AUDIOVISUEL</span>
-            </div>
-            <div>
-              <div class="media-icon">▷</div>
-              <h3>INP VIDÉOS</h3>
-              <p>
-                Retrouvez les vidéos, entretiens, présentations
-                et autres contenus audiovisuels.
-              </p>
-              <div class="media-arrow">→</div>
-            </div>
-          </a>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ANCRES POUR LES FUTURES SOUS-RUBRIQUES MEDIA -->
-
-    <div id="articles"></div>
-    <div id="actualites"></div>
-    <div id="videos"></div>
-
-    <!-- INP COMMUNICATION -->
-
-    <section class="communication" id="communication">
-      <div class="container">
-
-        <div class="reveal">
-          <span class="eyebrow">Relations et communication</span>
-          <h2 class="section-heading">INP<br>COMMUNICATION</h2>
-          <p class="section-intro">
-            Un espace dédié à la communication de l'organisation,
-            à la diffusion de ses informations et à ses relations
-            avec le public et les différents interlocuteurs.
-          </p>
-        </div>
-
-        <div class="communication-grid">
-
-          <div class="communication-box reveal">
-            <span>01 — INFORMATIONS</span>
-            <div>
-              <h3>Communiqués</h3>
-              <p>
-                Retrouvez les communications officielles et les
-                informations publiées par l'organisation.
-              </p>
-            </div>
-          </div>
-
-          <div class="communication-box reveal delay-1">
-            <span>02 — RELATIONS</span>
-            <div>
-              <h3>Relations extérieures</h3>
-              <p>
-                Un espace consacré aux échanges, aux prises de contact
-                et aux relations avec les différents interlocuteurs.
-              </p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- NOUS CONTACTER -->
-
-    <section class="contact white-section" id="contact">
-      <div class="container">
-
-        <div class="reveal">
-          <span class="eyebrow">Nos coordonnées</span>
-          <h2 class="section-heading">NOUS CONTACTER</h2>
-          <p class="section-intro">
-            Retrouvez les différents moyens de suivre l'INP
-            et de prendre contact avec l'organisation.
-          </p>
-        </div>
-
-        <div class="contact-grid">
-
-          <a href="mailto:impulsionnationale@gmail.com" class="contact-card reveal">
-            <div class="contact-symbol">✉</div>
-            <div>
-              <h3>MAIL</h3>
-              <p>Nous écrire par courrier électronique</p>
-            </div>
-            <span class="contact-arrow">↗</span>
-          </a>
-
-          <!-- Remplacer # par le véritable lien YouTube -->
-          <a href="#" class="contact-card reveal delay-1" target="_blank" rel="noopener noreferrer">
-            <div class="contact-symbol">▶</div>
-            <div>
-              <h3>YOUTUBE</h3>
-              <p>Retrouver nos contenus vidéo</p>
-            </div>
-            <span class="contact-arrow">↗</span>
-          </a>
-
-          <!-- Remplacer # par le véritable lien Instagram -->
-          <a href="#" class="contact-card reveal delay-2" target="_blank" rel="noopener noreferrer">
-            <div class="contact-symbol">◎</div>
-            <div>
-              <h3>INSTAGRAM</h3>
-              <p>Suivre notre compte Instagram</p>
-            </div>
-            <span class="contact-arrow">↗</span>
-          </a>
-
-          <!-- Remplacer # par le véritable lien X -->
-          <a href="#" class="contact-card reveal delay-3" target="_blank" rel="noopener noreferrer">
-            <div class="contact-symbol">𝕏</div>
-            <div>
-              <h3>X</h3>
-              <p>Retrouver nos publications sur X</p>
-            </div>
-            <span class="contact-arrow">↗</span>
-          </a>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- MILITER POUR LA DROITE EN 2027 -->
-
-    <section class="engagement" id="engagement">
-      <div class="container">
-        <div class="engagement-content reveal">
-
-          <span class="eyebrow">Perspective 2027</span>
-
-          <h2>
-            MILITER POUR<br>
-            LA DROITE EN<br>
-            <span>2027</span>
-          </h2>
-
-          <p>
-            À l'approche de l'échéance présidentielle de 2027,
-            l'INP souhaite consacrer un espace aux débats,
-            aux différentes sensibilités de droite et aux formes
-            d'engagement dans la vie publique.
-          </p>
-
-          <div class="engagement-note">
-            L'INP est une organisation indépendante d'information
-            et de réflexion. Cette rubrique a vocation à présenter
-            les débats et les possibilités de participation citoyenne,
-            sans prétendre qu'une alliance entre formations politiques
-            a déjà été conclue.
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- FOOTER -->
-
-  <footer class="footer">
-    <div class="container">
-
-      <div class="footer-main">
-        <a href="#accueil" class="footer-brand">
-          <img src="Gemini_Generated_Image_adb42cc1c9cba961.png" alt="Logo INP">
-          <div>
-            <strong>IMPULSION NATIONALE ET PATRIOTIQUE</strong>
-            <span>INP</span>
-          </div>
-        </a>
-
-        <div class="footer-motto">
-          UNITÉ · AVENIR · PATRIE
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <span>© 2026 — IMPULSION NATIONALE ET PATRIOTIQUE</span>
-        <a href="#accueil">Retour en haut ↑</a>
-      </div>
-
-    </div>
-  </footer>
-
-  <script>
-    // BARRE DE PROGRESSION
-
-    const progressBar = document.getElementById("progressBar");
-
-    function updateProgress() {
-      const scrollTop = window.scrollY;
-      const scrollHeight =
-        document.documentElement.scrollHeight - window.innerHeight;
-
-      const progress = scrollHeight > 0
-        ? (scrollTop / scrollHeight) * 100
-        : 0;
-
-      progressBar.style.width = progress + "%";
-    }
-
-    window.addEventListener("scroll", updateProgress, { passive: true });
-    window.addEventListener("resize", updateProgress);
-    updateProgress();
-
-
-    // ANIMATIONS À L'APPARITION
-
-    const revealElements = document.querySelectorAll(".reveal");
-
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          observer.unobserve(entry.target);
-        }
-      });
-    }, {
-      threshold: 0.12
-    });
-
-    revealElements.forEach((element) => {
-      observer.observe(element);
-    });
-
-
-    // MENU MOBILE
-
-    const menuToggle = document.getElementById("menuToggle");
-    const navLinks = document.getElementById("navLinks");
-
-    menuToggle.addEventListener("click", () => {
-      const isOpen = navLinks.classList.toggle("open");
-
-      menuToggle.setAttribute("aria-expanded", String(isOpen));
-      menuToggle.textContent = isOpen ? "×" : "☰";
-    });
-
-    navLinks.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        navLinks.classList.remove("open");
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.textContent = "☰";
-      });
-    });
-
-
-    // FERMETURE DU MENU AVEC LA TOUCHE ECHAP
-
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") {
-        navLinks.classList.remove("open");
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.textContent = "☰";
-      }
-    });
-  </script>
-
+<div class="progress-track"><div class="progress-bar" id="progressBar"></div></div>
+
+<header class="header">
+<div class="container nav">
+<a href="#accueil" class="brand">
+<img src="Gemini_Generated_Image_adb42cc1c9cba961.png" alt="Logo INP">
+<div class="brand-name">IMPULSION NATIONALE<span>ET PATRIOTIQUE</span></div>
+</a>
+<button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+<ul class="nav-links" id="navLinks">
+<li><a href="#accueil">Accueil</a></li>
+<li><a href="#inp">L'INP</a></li>
+<li><a href="#organisation">Organisation</a></li>
+<li><a href="#media">INP Média</a></li>
+<li><a href="#communication">Communication</a></li>
+<li><a href="#engagement">2027</a></li>
+<li><a href="#contact" class="nav-contact">Nous contacter</a></li>
+</ul>
+</div>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+<div class="container hero-grid">
+<div class="hero-content">
+<div class="hero-label reveal"><span></span>Organisation indépendante</div>
+<h1 class="reveal">IMPULSION <span>NATIONALE</span> ET PATRIOTIQUE</h1>
+<p class="hero-description reveal">Une organisation indépendante dédiée à l'information, à la réflexion politique et au dialogue entre les différentes sensibilités de droite en France.</p>
+<div class="hero-actions reveal">
+<a href="#inp" class="button button-primary">Découvrir l'INP →</a>
+<a href="#media" class="button button-outline">Explorer INP Média ↗</a>
+</div>
+</div>
+<div class="hero-visual reveal"><div class="logo-orbit"><img src="Gemini_Generated_Image_adb42cc1c9cba961.png" alt="Emblème de l'INP"></div></div>
+</div>
+<div class="hero-bottom"></div>
+</section>
+
+<section class="about white-section" id="inp">
+<div class="container">
+<div class="about-top reveal">
+<div><span class="eyebrow">Présentation</span><h2 class="heading">L'INP</h2></div>
+<p class="intro">Impulsion Nationale et Patriotique est un espace indépendant d'information, de réflexion et de dialogue consacré aux différentes sensibilités de droite en France.</p>
+</div>
+<div class="about-list">
+<article class="about-item reveal"><span class="about-number">01</span><span class="about-arrow">↗</span><div><h3>Qui sommes-nous ?</h3><p>Une organisation indépendante qui souhaite favoriser la connaissance des idées, des courants et des débats qui traversent la vie politique française.</p></div><span>→</span></article>
+<article class="about-item reveal"><span class="about-number">02</span><span class="about-arrow">↗</span><div><h3>Notre démarche</h3><p>Informer, présenter différentes sensibilités et créer un espace de dialogue dans lequel les idées peuvent être étudiées et confrontées.</p></div><span>→</span></article>
+<article class="about-item reveal"><span class="about-number">03</span><span class="about-arrow">↗</span><div><h3>Notre identité</h3><p>Une démarche indépendante, tournée vers l'information, la réflexion et la compréhension des enjeux institutionnels et politiques contemporains.</p></div><span>→</span></article>
+<article class="about-item reveal"><span class="about-number">04</span><span class="about-arrow">↗</span><div><h3>Notre horizon</h3><p>Observer les débats politiques à l'approche de 2027 et étudier les possibilités de dialogue entre les différentes sensibilités de droite.</p></div><span>→</span></article>
+</div>
+</div>
+</section>
+
+<section class="organisation" id="organisation">
+<div class="container organisation-layout">
+<div><span class="eyebrow">Structure et fonctionnement</span><h2 class="heading">Organisation</h2><p class="intro">Découvrez la structure de l'INP, son fonctionnement, ses responsabilités et ses différentes activités.</p></div>
+<div class="organisation-card"><h3>Une structure indépendante</h3><p>L'INP s'organise autour d'une direction et de plusieurs activités complémentaires. Cette rubrique présente son organisation et ses modalités de fonctionnement.</p><div class="organisation-points"><div class="organisation-point">Direction et responsabilités</div><div class="organisation-point">Fonctionnement de l'organisation</div><div class="organisation-point">Activités et communication</div><div class="organisation-point">Dialogue et relations extérieures</div></div></div>
+</div>
+</section>
+
+<section class="media white-section" id="media">
+<div class="container">
+<div class="media-header reveal">
+<div><span class="eyebrow">Information et contenus</span><h2 class="heading">INP MÉDIA</h2></div>
+<p>Un espace consacré à l'information, aux publications et aux contenus audiovisuels autour de la vie politique et des débats publics.</p>
+</div>
+<div class="media-grid">
+<a href="#articles" class="media-card reveal"><span class="media-index">01 / PUBLICATIONS</span><div><div class="media-icon">▤</div><h3>INP ARTICLES</h3><p>Retrouvez les articles, textes, dossiers et publications proposés par l'INP.</p><div class="media-arrow">→</div></div></a>
+<a href="#actualites" class="media-card reveal"><span class="media-index">02 / INFORMATION</span><div><div class="media-icon">◷</div><h3>INP ACTUALITÉS</h3><p>Suivez les informations classées par grands thèmes et issues de médias d'information.</p><div class="media-arrow">→</div></div></a>
+<a href="#videos" class="media-card reveal"><span class="media-index">03 / AUDIOVISUEL</span><div><div class="media-icon">▷</div><h3>INP VIDÉOS</h3><p>Retrouvez les vidéos, entretiens, présentations et contenus audiovisuels.</p><div class="media-arrow">→</div></div></a>
+</div>
+</div>
+</section>
+
+<!-- INP ARTICLES -->
+<section class="news-section" id="articles">
+<div class="container">
+<div class="news-top"><div><span class="eyebrow">Publications</span><h2 class="heading">INP ARTICLES</h2></div><p>Cette rubrique accueillera les articles, dossiers et textes publiés directement par l'INP.</p></div>
+<div class="news-grid"><div class="news-message">Les publications de l'INP seront présentées dans cet espace.</div></div>
+</div>
+</section>
+
+<!-- INP ACTUALITES -->
+<section class="news-section" id="actualites">
+<div class="container">
+<div class="news-top">
+<div><span class="eyebrow">Veille et information</span><h2 class="heading">INP ACTUALITÉS</h2></div>
+<p>Une sélection d'articles issus de médias d'information, organisée par thèmes. Consultez chaque article auprès de sa source originale.</p>
+</div>
+<div class="news-status">
+<span id="newsCount">Chargement des articles…</span>
+<span>Dernière mise à jour : <strong id="newsUpdate">En attente</strong></span>
+</div>
+<div class="news-tabs" id="newsTabs">
+<button class="news-tab active" data-category="Tous">Tout</button>
+<button class="news-tab" data-category="Politique">Politique</button>
+<button class="news-tab" data-category="Économie">Économie</button>
+<button class="news-tab" data-category="France">France</button>
+<button class="news-tab" data-category="Monde">Monde</button>
+<button class="news-tab" data-category="La droite en France">La droite en France</button>
+</div>
+<div class="news-grid" id="newsGrid">
+<div class="news-message">Chargement des actualités…</div>
+</div>
+<div class="news-load" id="newsLoad" hidden><button type="button">Afficher davantage</button></div>
+</div>
+</section>
+
+<!-- INP VIDEOS -->
+<section class="news-section" id="videos">
+<div class="container">
+<div class="news-top"><div><span class="eyebrow">Audiovisuel</span><h2 class="heading">INP VIDÉOS</h2></div><p>Retrouvez ici les contenus audiovisuels publiés par l'INP.</p></div>
+<div class="news-grid"><div class="news-message">Les vidéos de l'INP seront présentées dans cet espace.</div></div>
+</div>
+</section>
+
+<section class="communication" id="communication">
+<div class="container">
+<div class="reveal"><span class="eyebrow">Relations et communication</span><h2 class="heading">INP<br>COMMUNICATION</h2><p class="intro">Un espace dédié à la communication de l'organisation, à la diffusion de ses informations et à ses relations avec le public.</p></div>
+<div class="communication-grid">
+<div class="communication-box"><span>01 — INFORMATIONS</span><div><h3>Communiqués</h3><p>Retrouvez les communications officielles et les informations publiées par l'organisation.</p></div></div>
+<div class="communication-box"><span>02 — RELATIONS</span><div><h3>Relations extérieures</h3><p>Un espace consacré aux échanges et aux prises de contact avec les différents interlocuteurs.</p></div></div>
+</div>
+</div>
+</section>
+
+<section class="contact white-section" id="contact">
+<div class="container">
+<div><span class="eyebrow">Nos coordonnées</span><h2 class="heading">NOUS CONTACTER</h2><p class="intro">Retrouvez les différents moyens de suivre l'INP et de prendre contact avec l'organisation.</p></div>
+<div class="contact-grid">
+<a href="mailto:impulsionnationale@gmail.com" class="contact-card"><div class="contact-symbol">✉</div><div><h3>MAIL</h3><p>Nous écrire par courrier électronique</p></div><span class="contact-arrow">↗</span></a>
+<a href="https://www.youtube.com/" class="contact-card" target="_blank" rel="noopener noreferrer"><div class="contact-symbol">▶</div><div><h3>YOUTUBE</h3><p>Retrouver les contenus vidéo de l'INP</p></div><span class="contact-arrow">↗</span></a>
+<a href="https://x.com/IMPULSIONNrl" class="contact-card" target="_blank" rel="noopener noreferrer"><div class="contact-symbol">𝕏</div><div><h3>X</h3><p>Retrouver les publications de l'INP</p></div><span class="contact-arrow">↗</span></a>
+<a href="https://github.com/Uasrn/IMPULSION-NATIONALE-ET-PATRIOTIQUE" class="contact-card" target="_blank" rel="noopener noreferrer"><div class="contact-symbol">⌘</div><div><h3>SITE ET DÉPÔT</h3><p>Accéder au projet en ligne</p></div><span class="contact-arrow">↗</span></a>
+</div>
+</div>
+</section>
+
+<section class="engagement" id="engagement">
+<div class="container engagement-content">
+<span class="eyebrow">Perspective 2027</span>
+<h2>MILITER POUR<br>LA DROITE EN<br><span>2027</span></h2>
+<p>À l'approche de l'échéance présidentielle de 2027, l'INP souhaite consacrer un espace aux débats, aux différentes sensibilités de droite et aux formes d'engagement dans la vie publique.</p>
+<div class="engagement-note">L'INP est une organisation indépendante d'information et de réflexion. Cette rubrique a vocation à présenter les débats et les possibilités de participation citoyenne, sans prétendre qu'une alliance entre formations politiques a déjà été conclue.</div>
+</div>
+</section>
+</main>
+
+<footer class="footer">
+<div class="container">
+<div class="footer-main">
+<a href="#accueil" class="footer-brand"><img src="Gemini_Generated_Image_adb42cc1c9cba961.png" alt="Logo INP"><div><strong>IMPULSION NATIONALE ET PATRIOTIQUE</strong><span>INP</span></div></a>
+<div class="footer-motto">UNITÉ · AVENIR · PATRIE</div>
+</div>
+<div class="footer-bottom"><span>© 2026 — IMPULSION NATIONALE ET PATRIOTIQUE</span><a href="#accueil">Retour en haut ↑</a></div>
+</div>
+</footer>
+
+<script>
+// BARRE DE PROGRESSION
+const progressBar=document.getElementById("progressBar");
+function updateProgress(){
+const max=document.documentElement.scrollHeight-window.innerHeight;
+progressBar.style.width=(max>0?window.scrollY/max*100:0)+"%";
+}
+window.addEventListener("scroll",updateProgress,{passive:true});
+window.addEventListener("resize",updateProgress);
+updateProgress();
+
+// ANIMATIONS
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target);}
+});
+},{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+
+// MENU MOBILE
+const menuToggle=document.getElementById("menuToggle");
+const navLinks=document.getElementById("navLinks");
+menuToggle.addEventListener("click",()=>{
+const open=navLinks.classList.toggle("open");
+menuToggle.setAttribute("aria-expanded",String(open));
+menuToggle.textContent=open?"×":"☰";
+});
+navLinks.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{
+navLinks.classList.remove("open");
+menuToggle.setAttribute("aria-expanded","false");
+menuToggle.textContent="☰";
+}));
+document.addEventListener("keydown",e=>{
+if(e.key==="Escape"){
+navLinks.classList.remove("open");
+menuToggle.setAttribute("aria-expanded","false");
+menuToggle.textContent="☰";
+}
+});
+
+// INP ACTUALITES : CHARGEMENT DU JSON
+const newsGrid=document.getElementById("newsGrid");
+const newsCount=document.getElementById("newsCount");
+const newsUpdate=document.getElementById("newsUpdate");
+const newsTabs=document.getElementById("newsTabs");
+const newsLoad=document.getElementById("newsLoad");
+let allArticles=[];
+let selectedCategory="Tous";
+let displayedCount=12;
+
+function safeText(value){
+return String(value??"").replace(/[&<>"']/g,char=>({
+"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"
+})[char]);
+}
+function formatDate(value){
+if(!value)return "Date non précisée";
+const date=new Date(value);
+if(Number.isNaN(date.getTime()))return safeText(value);
+return date.toLocaleDateString("fr-FR",{day:"2-digit",month:"long",year:"numeric"});
+}
+function renderNews(){
+const filtered=selectedCategory==="Tous"
+?allArticles
+:allArticles.filter(article=>article.category===selectedCategory);
+newsCount.textContent=filtered.length+" article(s) dans cette rubrique";
+const visible=filtered.slice(0,displayedCount);
+if(!visible.length){
+newsGrid.innerHTML='<div class="news-message">Aucun article disponible dans cette rubrique pour le moment.</div>';
+newsLoad.hidden=true;
+return;
+}
+newsGrid.innerHTML=visible.map(article=>{
+const title=safeText(article.title);
+const summary=safeText(article.summary||"Consulter l'article original pour découvrir l'information.");
+const source=safeText(article.source||"Source non précisée");
+const category=safeText(article.category||"Actualité");
+const date=formatDate(article.published);
+let link="#";
+try{
+const url=new URL(article.link);
+if(url.protocol==="https:"||url.protocol==="http:")link=url.href;
+}catch(error){}
+return `<article class="news-card">
+<div class="news-meta"><span class="news-category">${category}</span><span>${date}</span></div>
+<h3>${title}</h3>
+<p>${summary}</p>
+<div class="news-source"><span>${source}</span>${link!=="#" ? `<a class="news-link" href="${safeText(link)}" target="_blank" rel="noopener noreferrer">Lire l'article ↗</a>` : "<span>Lien indisponible</span>"}</div>
+</article>`;
+}).join("");
+newsLoad.hidden=filtered.length<=displayedCount;
+}
+newsTabs.addEventListener("click",event=>{
+const button=event.target.closest("button[data-category]");
+if(!button)return;
+selectedCategory=button.dataset.category;
+displayedCount=12;
+newsTabs.querySelectorAll(".news-tab").forEach(tab=>tab.classList.toggle("active",tab===button));
+renderNews();
+});
+newsLoad.querySelector("button").addEventListener("click",()=>{
+displayedCount+=12;
+renderNews();
+});
+
+async function loadNews(){
+try{
+const response=await fetch("data/actualites.json?cache="+Date.now(),{cache:"no-store"});
+if(!response.ok)throw new Error("Impossible de charger le fichier des actualités.");
+const data=await response.json();
+if(!Array.isArray(data.articles))throw new Error("Le format du fichier actualités est incorrect.");
+allArticles=data.articles.filter(article=>article&&article.title&&article.category);
+allArticles.sort((a,b)=>{
+const da=Date.parse(a.published)||0;
+const db=Date.parse(b.published)||0;
+return db-da;
+});
+newsUpdate.textContent=data.last_update?formatDate(data.last_update)+" à "+new Date(data.last_update).toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"}):"Non précisée";
+renderNews();
+}catch(error){
+newsCount.textContent="Actualités indisponibles";
+newsUpdate.textContent="Mise à jour impossible";
+newsGrid.innerHTML='<div class="news-message">Impossible de récupérer les actualités. Vérifiez que le fichier <strong>data/actualites.json</strong> est bien publié sur le site et réessayez plus tard.</div>';
+console.error(error);
+}
+}
+loadNews();
+// Vérification périodique du fichier publié
+setInterval(loadNews,5*60*1000);
+</script>
 </body>
 </html>
