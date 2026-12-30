@@ -1,0 +1,1138 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08172c">
+  <meta name="description" content="Impulsion Nationale et Patriotique — Organisation, actualités, média et réflexions citoyennes.">
+  <title>INP — Impulsion Nationale et Patriotique</title>
+
+  <style>
+    :root {
+      --navy: #08172c;
+      --navy-light: #102947;
+      --blue: #174b83;
+      --red: #c52d3a;
+      --white: #ffffff;
+      --light: #f3f5f8;
+      --text: #182638;
+      --muted: #788493;
+      --border: rgba(255,255,255,.12);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* BARRE DE NAVIGATION */
+
+    .topbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(8,23,44,.96);
+      backdrop-filter: blur(15px);
+      border-bottom: 1px solid var(--border);
+      transition: .3s;
+    }
+
+    .nav-container {
+      max-width: 1250px;
+      height: 82px;
+      margin: auto;
+      padding: 0 25px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+    }
+
+    .brand img {
+      width: 58px;
+      height: 58px;
+      object-fit: contain;
+    }
+
+    .brand-name {
+      color: white;
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 1.4px;
+      line-height: 1.4;
+    }
+
+    .brand-name span {
+      display: block;
+      color: #b7c8dc;
+      font-size: 10px;
+      letter-spacing: 3px;
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 27px;
+    }
+
+    .nav-links a {
+      color: #d7e0eb;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .5px;
+      transition: .25s;
+    }
+
+    .nav-links a:hover {
+      color: white;
+    }
+
+    .nav-links .contact-link {
+      padding: 12px 19px;
+      background: var(--red);
+      color: white;
+      border-radius: 3px;
+    }
+
+    .menu-toggle {
+      display: none;
+      color: white;
+      background: none;
+      border: none;
+      font-size: 27px;
+      cursor: pointer;
+    }
+
+    /* ACCUEIL */
+
+    .hero {
+      min-height: 760px;
+      padding: 160px 25px 100px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 75% 45%, rgba(35,91,145,.32), transparent 48%),
+        linear-gradient(120deg, #071426 0%, #0b213c 60%, #102e4c 100%);
+      color: white;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 600px;
+      height: 600px;
+      border: 1px solid rgba(255,255,255,.07);
+      border-radius: 50%;
+      right: -100px;
+      top: 80px;
+      animation: rotate 45s linear infinite;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 430px;
+      height: 430px;
+      border: 1px solid rgba(255,255,255,.06);
+      border-radius: 50%;
+      right: -15px;
+      top: 165px;
+      animation: rotate 35s linear infinite reverse;
+    }
+
+    .hero-inner {
+      max-width: 1200px;
+      width: 100%;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      align-items: center;
+      gap: 60px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #a9c5e1;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 34px;
+      height: 2px;
+      background: var(--red);
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 5.3vw, 72px);
+      line-height: 1.08;
+      letter-spacing: -2px;
+      margin-bottom: 25px;
+      max-width: 700px;
+    }
+
+    .hero h1 span {
+      color: #8db4dc;
+    }
+
+    .hero-description {
+      color: #c1ccda;
+      font-size: 16px;
+      line-height: 1.9;
+      max-width: 590px;
+      margin-bottom: 38px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px 25px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      transition: .3s;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background: var(--red);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: #e13b49;
+      transform: translateY(-3px);
+    }
+
+    .btn-outline {
+      border-color: rgba(255,255,255,.4);
+      color: white;
+    }
+
+    .btn-outline:hover {
+      background: white;
+      color: var(--navy);
+    }
+
+    .hero-emblem {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    .logo-orbit {
+      width: 350px;
+      height: 350px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(255,255,255,.18);
+      border-radius: 50%;
+      position: relative;
+      animation: float 6s ease-in-out infinite;
+    }
+
+    .logo-orbit::before {
+      content: "";
+      position: absolute;
+      inset: 18px;
+      border: 1px dashed rgba(255,255,255,.2);
+      border-radius: 50%;
+      animation: rotate 30s linear infinite;
+    }
+
+    .logo-orbit img {
+      width: 245px;
+      height: 245px;
+      object-fit: contain;
+      filter: drop-shadow(0 15px 25px rgba(0,0,0,.25));
+    }
+
+    .hero-caption {
+      position: absolute;
+      bottom: -40px;
+      color: #9fb3ca;
+      font-size: 10px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+    }
+
+    /* BANDEAU TRICOLORE */
+
+    .tricolore {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      height: 5px;
+    }
+
+    .tricolore div:nth-child(1) { background: #174b83; }
+    .tricolore div:nth-child(2) { background: white; }
+    .tricolore div:nth-child(3) { background: var(--red); }
+
+    /* STRUCTURE DES SECTIONS */
+
+    .section {
+      padding: 105px 25px;
+    }
+
+    .section-inner {
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section-heading {
+      margin-bottom: 48px;
+    }
+
+    .section-label {
+      color: var(--red);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 17px;
+    }
+
+    .section-heading h2 {
+      color: var(--navy);
+      font-size: clamp(30px, 4vw, 43px);
+      letter-spacing: -1px;
+      margin-bottom: 17px;
+    }
+
+    .section-heading p {
+      max-width: 650px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    /* PRESENTATION */
+
+    .presentation {
+      background: white;
+    }
+
+    .presentation-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 75px;
+      align-items: center;
+    }
+
+    .presentation-text p {
+      color: #667487;
+      line-height: 1.9;
+      font-size: 15px;
+      margin-bottom: 20px;
+    }
+
+    .presentation-panel {
+      min-height: 330px;
+      background: linear-gradient(140deg, var(--navy), #174b83);
+      padding: 45px;
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .presentation-panel::after {
+      content: "INP";
+      position: absolute;
+      right: -10px;
+      bottom: -55px;
+      font-size: 180px;
+      font-weight: 900;
+      color: rgba(255,255,255,.055);
+    }
+
+    .presentation-panel h3 {
+      font-size: 24px;
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .presentation-panel p {
+      color: #d0dce9;
+      line-height: 1.8;
+      font-size: 14px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .motto {
+      margin-top: 35px;
+      color: white;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* TROIS PÔLES */
+
+    .poles {
+      background: var(--light);
+    }
+
+    .poles-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .pole-card {
+      background: white;
+      padding: 38px 30px;
+      border-bottom: 3px solid transparent;
+      box-shadow: 0 10px 35px rgba(8,23,44,.035);
+      transition: .35s;
+    }
+
+    .pole-card:hover {
+      transform: translateY(-9px);
+      border-bottom-color: var(--red);
+      box-shadow: 0 18px 40px rgba(8,23,44,.09);
+    }
+
+    .pole-number {
+      color: #c7d4e2;
+      font-size: 42px;
+      font-weight: 800;
+      margin-bottom: 25px;
+    }
+
+    .pole-card h3 {
+      color: var(--navy);
+      font-size: 20px;
+      margin-bottom: 15px;
+    }
+
+    .pole-card p {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.8;
+      min-height: 75px;
+      margin-bottom: 25px;
+    }
+
+    .pole-card a {
+      color: var(--blue);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    /* ACTUALITES */
+
+    .news {
+      background: white;
+    }
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .news-card {
+      border: 1px solid #e8edf2;
+      background: white;
+      transition: .3s;
+    }
+
+    .news-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(8,23,44,.07);
+    }
+
+    .news-image {
+      height: 185px;
+      background: linear-gradient(135deg, #102947, #285b8c);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,.55);
+      font-size: 12px;
+      letter-spacing: 3px;
+      font-weight: 800;
+    }
+
+    .news-content {
+      padding: 25px;
+    }
+
+    .news-tag {
+      color: var(--red);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .news-content h3 {
+      font-size: 18px;
+      line-height: 1.5;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .news-content p {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    /* PUBLICATIONS */
+
+    .publications {
+      background: #f3f5f8;
+    }
+
+    .publication-box {
+      padding: 55px;
+      background: var(--navy);
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 35px;
+    }
+
+    .publication-box h3 {
+      font-size: 27px;
+      margin-bottom: 15px;
+    }
+
+    .publication-box p {
+      color: #b8c8da;
+      font-size: 14px;
+      line-height: 1.8;
+      max-width: 650px;
+    }
+
+    /* CONTACT */
+
+    .contact {
+      background: white;
+      text-align: center;
+    }
+
+    .contact .section-heading p {
+      margin: auto;
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: #061222;
+      color: white;
+      padding: 60px 25px 25px;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      gap: 40px;
+      padding-bottom: 45px;
+    }
+
+    .footer-brand {
+      max-width: 380px;
+    }
+
+    .footer-brand img {
+      width: 70px;
+      height: 70px;
+      object-fit: contain;
+      margin-bottom: 17px;
+    }
+
+    .footer-brand h3 {
+      font-size: 15px;
+      letter-spacing: 1px;
+      margin-bottom: 15px;
+    }
+
+    .footer-brand p {
+      color: #91a1b5;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    .footer-links h4 {
+      font-size: 12px;
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+    }
+
+    .footer-links a {
+      display: block;
+      color: #9eafc2;
+      font-size: 13px;
+      margin-bottom: 13px;
+      transition: .2s;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: auto;
+      border-top: 1px solid rgba(255,255,255,.1);
+      padding-top: 23px;
+      color: #718198;
+      font-size: 11px;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    /* ANIMATIONS */
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity .8s ease, transform .8s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-13px); }
+    }
+
+    @keyframes rotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 950px) {
+      .nav-links {
+        gap: 15px;
+      }
+
+      .nav-links a {
+        font-size: 10px;
+      }
+
+      .hero-inner {
+        gap: 20px;
+      }
+
+      .logo-orbit {
+        width: 280px;
+        height: 280px;
+      }
+
+      .logo-orbit img {
+        width: 200px;
+        height: 200px;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .nav-container {
+        height: 72px;
+      }
+
+      .brand img {
+        width: 48px;
+        height: 48px;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        padding: 25px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 22px;
+        border-top: 1px solid var(--border);
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .nav-links a {
+        font-size: 13px;
+      }
+
+      .hero {
+        padding-top: 125px;
+        min-height: auto;
+      }
+
+      .hero-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .eyebrow {
+        justify-content: center;
+      }
+
+      .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-buttons {
+        justify-content: center;
+      }
+
+      .hero-emblem {
+        margin-top: 50px;
+        margin-bottom: 35px;
+      }
+
+      .presentation-grid,
+      .poles-grid,
+      .news-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .presentation-panel {
+        min-height: 280px;
+      }
+
+      .publication-box {
+        padding: 35px;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+      }
+
+      .section {
+        padding: 75px 22px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="topbar">
+    <div class="nav-container">
+
+      <a href="#accueil" class="brand">
+        <img src="Gemini_Generated_Image_adb42cc1c9cba961.png" alt="Logo INP">
+        <div class="brand-name">
+          IMPULSION NATIONALE
+          <span>ET PATRIOTIQUE</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+      <nav class="nav-links">
+        <a href="#accueil">ACCUEIL</a>
+        <a href="#inp">L'INP</a>
+        <a href="#poles">NOS PÔLES</a>
+        <a href="#actualites">ACTUALITÉS</a>
+        <a href="#publications">PUBLICATIONS</a>
+        <a href="#contact" class="contact-link">CONTACT</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ACCUEIL -->
+    <section class="hero" id="accueil">
+      <div class="hero-inner">
+
+        <div class="hero-text">
+          <div class="eyebrow">Une organisation indépendante</div>
+
+          <h1>
+            IMPULSION<br>
+            NATIONALE<br>
+            <span>ET PATRIOTIQUE.</span>
+          </h1>
+
+          <p class="hero-description">
+            Un espace consacré à l'organisation, à l'information,
+            à la réflexion et au débat autour des enjeux politiques,
+            institutionnels et citoyens.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#inp" class="btn btn-primary">Découvrir l'INP</a>
+            <a href="#actualites" class="btn btn-outline">Nos actualités</a>
+          </div>
+        </div>
+
+        <div class="hero-emblem">
+          <div class="logo-orbit">
+            <img src="Gemini_Generated_Image_adb42cc1c9cba961.png" alt="Emblème de l'INP">
+          </div>
+          <div class="hero-caption">Unité · Avenir · Patrie</div>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="tricolore">
+      <div></div><div></div><div></div>
+    </div>
+
+    <!-- PRESENTATION -->
+    <section class="section presentation" id="inp">
+      <div class="section-inner presentation-grid">
+
+        <div class="presentation-text reveal">
+          <div class="section-heading">
+            <div class="section-label">Qui sommes-nous ?</div>
+            <h2>Comprendre. Réfléchir. Débattre.</h2>
+            <p>
+              L'INP est un projet d'organisation indépendante
+              articulé autour de plusieurs activités complémentaires.
+            </p>
+          </div>
+
+          <p>
+            Son ambition est de proposer un espace structuré pour
+            présenter des informations, publier des analyses et
+            favoriser la compréhension des grandes questions
+            politiques et institutionnelles.
+          </p>
+
+          <p>
+            Le site accueillera progressivement les présentations,
+            les travaux, les publications et les activités de l'organisation.
+          </p>
+        </div>
+
+        <div class="presentation-panel reveal">
+          <h3>Notre identité</h3>
+          <p>
+            Une démarche organisée autour de l'information,
+            de la réflexion citoyenne et de la publication
+            de contenus documentés.
+          </p>
+          <div class="motto">UNITÉ · AVENIR · PATRIE</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- LES TROIS PÔLES -->
+    <section class="section poles" id="poles">
+      <div class="section-inner">
+
+        <div class="section-heading reveal">
+          <div class="section-label">Nos activités</div>
+          <h2>Trois pôles complémentaires.</h2>
+          <p>
+            Trois espaces pour présenter l'organisation,
+            diffuser des contenus et développer la réflexion.
+          </p>
+        </div>
+
+        <div class="poles-grid">
+
+          <article class="pole-card reveal">
+            <div class="pole-number">01</div>
+            <h3>Organisation</h3>
+            <p>
+              Présentation de l'INP, de son fonctionnement,
+              de ses principes et de sa structure.
+            </p>
+            <a href="#contact">En savoir plus →</a>
+          </article>
+
+          <article class="pole-card reveal">
+            <div class="pole-number">02</div>
+            <h3>INP Média</h3>
+            <p>
+              Actualités, articles, formats éditoriaux
+              et contenus consacrés à la vie publique.
+            </p>
+            <a href="#actualites">Découvrir →</a>
+          </article>
+
+          <article class="pole-card reveal">
+            <div class="pole-number">03</div>
+            <h3>INP Réflexions</h3>
+            <p>
+              Analyses, dossiers, débats et réflexions
+              autour des enjeux contemporains.
+            </p>
+            <a href="#publications">Explorer →</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTUALITES -->
+    <section class="section news" id="actualites">
+      <div class="section-inner">
+
+        <div class="section-heading reveal">
+          <div class="section-label">INP Média</div>
+          <h2>Actualités & informations.</h2>
+          <p>
+            Retrouvez prochainement les dernières publications
+            et les informations relatives aux activités de l'INP.
+          </p>
+        </div>
+
+        <div class="news-grid">
+
+          <article class="news-card reveal">
+            <div class="news-image">INP MÉDIA</div>
+            <div class="news-content">
+              <div class="news-tag">Présentation</div>
+              <h3>Bienvenue sur le site de l'INP</h3>
+              <p>
+                Découvrez l'identité, les activités et les différents
+                espaces de notre organisation.
+              </p>
+            </div>
+          </article>
+
+          <article class="news-card reveal">
+            <div class="news-image">INP ACTUALITÉS</div>
+            <div class="news-content">
+              <div class="news-tag">Actualités</div>
+              <h3>Les informations de l'organisation</h3>
+              <p>
+                Retrouvez ici les futures communications
+                et les annonces officielles.
+              </p>
+            </div>
+          </article>
+
+          <article class="news-card reveal">
+            <div class="news-image">INP RÉFLEXIONS</div>
+            <div class="news-content">
+              <div class="news-tag">Réflexions</div>
+              <h3>Les grands enjeux du débat public</h3>
+              <p>
+                Un espace destiné aux analyses, aux dossiers
+                et à la réflexion documentée.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section class="section publications" id="publications">
+      <div class="section-inner">
+
+        <div class="publication-box reveal">
+          <div>
+            <div class="section-label">INP Réflexions</div>
+            <h3>Analyses, dossiers et publications.</h3>
+            <p>
+              Un espace dédié aux travaux de fond, aux documents
+              de référence et aux réflexions sur les institutions,
+              la société et la vie publique.
+            </p>
+          </div>
+
+          <a href="#contact" class="btn btn-primary">Nos publications</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="section-inner">
+
+        <div class="section-heading reveal">
+          <div class="section-label">Nous contacter</div>
+          <h2>Entrer en contact avec l'INP.</h2>
+          <p>
+            Pour toute demande d'information ou question relative
+            à l'organisation, vous pourrez retrouver ici les coordonnées
+            et les moyens de contact officiels.
+          </p>
+        </div>
+
+        <a href="mailto:impulsionnationale@gmail.com" class="btn btn-primary">
+          Nous contacter
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+
+      <div class="footer-brand">
+        <img src="Gemini_Generated_Image_adb42cc1c9cba961.png" alt="Logo INP">
+        <h3>IMPULSION NATIONALE ET PATRIOTIQUE</h3>
+        <p>
+          Organisation indépendante consacrée à l'information,
+          à la réflexion et au débat citoyen.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>EXPLORER</h4>
+        <a href="#accueil">Accueil</a>
+        <a href="#inp">L'INP</a>
+        <a href="#poles">Nos pôles</a>
+        <a href="#actualites">Actualités</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>INFORMATIONS</h4>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact">Mentions légales</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 — IMPULSION NATIONALE ET PATRIOTIQUE</span>
+      <span>UNITÉ · AVENIR · PATRIE</span>
+    </div>
+  </footer>
+
+  <script>
+    // Menu mobile
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("active");
+      menuToggle.setAttribute("aria-expanded", isOpen);
+      menuToggle.textContent = isOpen ? "✕" : "☰";
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+      });
+    });
+
+    // Animations au défilement
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll(".reveal").forEach(element => {
+      observer.observe(element);
+    });
+
+    // Réduction de la barre lors du défilement
+    window.addEventListener("scroll", () => {
+      const header = document.querySelector(".topbar");
+      header.style.boxShadow = window.scrollY > 30
+        ? "0 5px 25px rgba(0,0,0,.18)"
+        : "none";
+    });
+  </script>
+
+</body>
+</html>
