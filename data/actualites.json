@@ -1,4 +1,725 @@
 {
-  "last_update": null,
-  "articles": []
+  "last_update": "2026-12-30T10:18:20.786930+00:00",
+  "articles": [
+    {
+      "title": "Frappes américaines à Cuba : le pape appelle à un \"dialogue constructif\" entre les deux parties",
+      "summary": "Le souverain pontife, de nationalité américaine, a aussi appelé au \"respect de la souveraineté nationale\", deux jours après les frappes des Etats-Unis sur l'île.",
+      "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 11:12:46 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Le gardien brésilien de Santos Diogenes porté disparu en mer dans un accident de bateau ayant fait trois morts",
+      "summary": "Son club a confirmé la nouvelle dans un communiqué publié dans la nuit de mardi à mercredi.",
+      "link": "https://www.franceinfo.fr/sports/foot/le-gardien-bresilien-de-santos-diogenes-porte-disparu-en-mer-dans-un-accident-de-bateau-ayant-fait-trois-morts_8349683.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 11:12:25 +0100",
+      "category": "France"
+    },
+    {
+      "title": "La Corée du Nord accusée d'avoir volé sept milliards de dollars en cryptomonnaies en 2026, un record",
+      "summary": "Selon les services de renseignements sud-coréens, la Corée du Nord a constitué le \"plus important butin en cryptomonnaies jamais obtenu\". Séoul redoute des attaques à venir à un niveau \"industriel\".",
+      "link": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/la-coree-du-nord-accusee-d-avoir-vole-sept-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_8319867.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 11:12:18 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "Budget 2027 : 11 recours vont être examinés par le Conseil constitutionnel ce 30 décembre",
+      "summary": "Le budget 2027 est suspendu aux décisions du Conseil constitutionnel. Les sages doivent se prononcer ce mercredi 30 décembre, alors que plusieurs mesures ont fait l’objet d'un nombre record de saisines. Il s'agit de la dernière étape pour que le budget puisse être promulgué avant la fin de l'année.",
+      "link": "https://www.franceinfo.fr/economie/budget/budget-2027-11-recours-vont-etre-examines-par-le-conseil-constitutionnel-ce-30-decembre_8349665.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 11:10:59 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "Des huîtres plus petites et plus rares… Frappés par la sécheresse et la baisse du pouvoir d'achat, les ostréiculteurs craignent \"la double peine\"",
+      "summary": "Frappés par la sécheresse de l'été 2026, les éleveurs d'huîtres ont perdu jusqu'à 30% de leur production. Malgré les bonnes ventes des fêtes de fin d'année, le secteur peine à compenser ces pertes.",
+      "link": "https://www.franceinfo.fr/sante/alimentation/des-huitres-plus-petites-et-moins-abrares-frappes-par-la-secheresse-et-la-baisse-du-pouvoir-d-achat-les-ostreiculteurs-craignent-la-double-peine_8348804.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 10:57:37 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "Des huîtres plus petites et plus rares… Frappés par la sécheresse et la baisse du pouvoir d'achat, les ostréiculteurs craignent \"la double peine\"",
+      "summary": "Frappés par la sécheresse de l'été 2026, les éleveurs d'huîtres ont perdu jusqu'à 30% de leur production. Malgré les bonnes ventes des fêtes de fin d'année, le secteur peine à compenser ces pertes.",
+      "link": "https://www.franceinfo.fr/sante/alimentation/des-huitres-plus-petites-et-moins-abrares-frappes-par-la-secheresse-et-la-baisse-du-pouvoir-d-achat-les-ostreiculteurs-craignent-la-double-peine_8348804.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 10:57:37 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "Des huîtres plus petites et plus rares… Frappés par la sécheresse et la baisse du pouvoir d'achat, les ostréiculteurs craignent \"la double peine\"",
+      "summary": "Frappés par la sécheresse de l'été 2026, les éleveurs d'huîtres ont perdu jusqu'à 30% de leur production. Malgré les bonnes ventes des fêtes de fin d'année, le secteur peine à compenser ces pertes.",
+      "link": "https://www.franceinfo.fr/sante/alimentation/des-huitres-plus-petites-et-moins-abrares-frappes-par-la-secheresse-et-la-baisse-du-pouvoir-d-achat-les-ostreiculteurs-craignent-la-double-peine_8348804.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 10:57:37 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Mesures floues, revirements et ambiguïtés idéologiques… La mauvaise passe médiatique de David Lisnard",
+      "summary": "En tête des sondages dans son camp, David Lisnard traverse pourtant une zone de turbulences. Entre ses explications confuses sur les retraites, son flou sur l'interdiction du voile et ses éloges envers Sarah Knafo, le maire de Cannes peine à clarifier sa politique.",
+      "link": "https://www.franceinfo.fr/elections/mesures-floues-revirements-et-convergences-avec-sarah-knafo-la-mauvaise-passe-mediatique-de-david-lisnard_8349041.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 10:56:00 +0100",
+      "category": "Politique"
+    },
+    {
+      "title": "Mesures floues, revirements et ambiguïtés idéologiques… La mauvaise passe médiatique de David Lisnard",
+      "summary": "En tête des sondages dans son camp, David Lisnard traverse pourtant une zone de turbulences. Entre ses explications confuses sur les retraites, son flou sur l'interdiction du voile et ses éloges envers Sarah Knafo, le maire de Cannes peine à clarifier sa politique.",
+      "link": "https://www.franceinfo.fr/elections/mesures-floues-revirements-et-convergences-avec-sarah-knafo-la-mauvaise-passe-mediatique-de-david-lisnard_8349041.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 10:56:00 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Sébastien Lecornu souhaite que la question du logement soit au cœur de la campagne présidentielle",
+      "summary": "Après avoir échoué à avoir trouvé un compromis sur un texte pour lutter contre la crise du logement, le Premier ministre souhaite que la loi soit votée \"avant la fin de l'hiver\".",
+      "link": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/sebastien-lecornu-souhaite-que-la-question-du-logement-soit-au-c-ur-de-la-campagne-presidentielle_8349005.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 10:52:16 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "L'effondrement d'un immeuble en Allemagne a fait huit morts",
+      "summary": "La police et le parquet ont ouvert mardi une enquête contre un habitant de l'immeuble soupçonné d'avoir provoqué une explosion.",
+      "link": "https://www.franceinfo.fr/monde/europe/allemagne/le-bilan-de-l-effondrement-d-un-immeuble-en-allemagne-grimpe-a-huit-morts_8349668.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 10:50:07 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "L'effondrement d'un immeuble en Allemagne a fait huit morts",
+      "summary": "La police et le parquet ont ouvert mardi une enquête contre un habitant de l'immeuble soupçonné d'avoir provoqué une explosion.",
+      "link": "https://www.franceinfo.fr/monde/europe/allemagne/le-bilan-de-l-effondrement-d-un-immeuble-en-allemagne-grimpe-a-huit-morts_8349668.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 10:50:07 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Un lot de saumon fumé vendu par Intermarché rappelé pour risque de listériose",
+      "summary": "Le site appelle les consommateurs à \"ne plus consommer\" le lot et à \"rapporter le produit au point de vente\". Les personnes qui l'auraient consommé et qui présenteraient des symptômes \"sont invitées à consulter leur médecin traitant\", explique Rappel Conso.",
+      "link": "https://www.franceinfo.fr/sante/alimentation/un-lot-de-saumon-fume-vendu-par-intermarche-rappele-pour-risque-de-listeriose_8349578.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 10:23:56 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Le site de télépaiement des contraventions de nouveau accessible, quelques jours après une suspicion de cyberattaque",
+      "summary": "Le site était inaccessible depuis le 24 décembre, après une suspicion de cyberattaque. Un \"délai de tolérance\" avait été mis en place pour le paiement en ligne des amendes.",
+      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-telepaiement-des-contraventions-de-nouveau-accessible-quelques-jours-apres-une-suspicion-de-cyberattaque_8349647.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 10:18:05 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Guerre en Ukraine : \"Ce qui frappe, c'est que les attaques réciproques sont de plus en plus en profondeur\", commente le géopolitologue Thierry Garcin",
+      "summary": "Thierry Garcin, géopolitologue et chercheur associé à l’Université Paris Cité, était l'invité actu de franceinfo, ce mercredi 30 décembre. Il s'exprime notamment sur la guerre en Ukraine, après que de nouveaux bombardements ont eu lieu dans la nuit à Kiev, à la vielle d'une nouvelle trêve.",
+      "link": "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/guerre-en-ukraine-ce-qui-frappe-c-est-que-les-attaques-reciproques-sont-de-plus-en-plus-en-profondeur-commente-le-geopolitologue-thierry-garcin_8349608.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 10:15:59 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "Donald Trump évoque de \"très bonnes discussions\" avec Cuba",
+      "summary": "Donald Trump a affirmé, mardi 29 décembre, que les Etats-Unis menaient des “discussions extrêmement bonnes” avec Cuba, deux jours après avoir bombardé le port de La Havane.",
+      "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/donald-trump-evoque-de-tres-bonnes-discussions-avec-cuba_8349671.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 10:12:43 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "Des frappes russes provoquent une panne d'électricité totale dans le centre de l'Ukraine, des centaines de mineurs bloqués sous terre",
+      "summary": "La compagnie régionale d'électricité n'a pas précisé quand le courant serait rétabli. La population ukrainienne doit éviter les déplacements non indispensables.",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-causent-une-panne-d-electricite-totale-dans-le-centre-de-l-ukraine-223-mineurs-sont-bloques-sous-terre_8349470.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 10:10:58 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "Des frappes russes provoquent une panne d'électricité totale dans le centre de l'Ukraine, des centaines de mineurs bloqués sous terre",
+      "summary": "La compagnie régionale d'électricité n'a pas précisé quand le courant serait rétabli. La population ukrainienne doit éviter les déplacements non indispensables.",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-causent-une-panne-d-electricite-totale-dans-le-centre-de-l-ukraine-223-mineurs-sont-bloques-sous-terre_8349470.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 10:10:58 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Kiev, la capitale ukrainienne, de nouveau attaquée par la Russie à quelques heures de la trêve du Nouvel An",
+      "summary": "D'après le maire de la ville, Vitali Klitschko, deux sites de la rive est du Dniepr, le fleuve qui traverse Kiev, ont été touchés.",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-capitale-ukrainienne-kiev-attaquee-quelques-heures-avant-la-treve-du-nouvel-an_8349584.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 09:51:09 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "Kiev, la capitale ukrainienne, de nouveau attaquée par la Russie à quelques heures de la trêve du Nouvel An",
+      "summary": "D'après le maire de la ville, Vitali Klitschko, deux sites de la rive est du Dniepr, le fleuve qui traverse Kiev, ont été touchés.",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-capitale-ukrainienne-kiev-attaquee-quelques-heures-avant-la-treve-du-nouvel-an_8349584.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 09:51:09 +0100",
+      "category": "France"
+    },
+    {
+      "title": "En 2026, l'agriculture en Bretagne a souffert des \"effets de la sécheresse\" et d'une mauvaise conjoncture économique\", selon la chambre d'agriculture régionale",
+      "summary": "À cause de la sécheresse, \"les rendements ont été beaucoup moins bons\", avec des conséquences sur les revenus de la profession, souligne le président de la Chambre d'agriculture régionale, Laurent Kerlir, mercredi sur ICI Armorique.",
+      "link": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/en-2026-l-agriculture-en-bretagne-a-souffert-des-effets-de-la-secheresse-et-d-une-mauvaise-conjoncture-economique-selon-la-chambre-d-agriculture-regionale_8349596.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 09:46:47 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "\"Le coût d'une attaque a drastiquement diminué\" : pourquoi les cyberattaques se multiplient en cette fin d’année",
+      "summary": "Entre le développement d'IA spécialisées en cyberattaques, la découverte régulière de failles de sécurité critiques et la persistance de vulnérabilités élémentaires, tous les ingrédients sont réunis pour un raz-de-marée de piratages. Et ce n'est sans doute que le début.",
+      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cout-d-une-attaque-a-drastiquement-diminue-pourquoi-les-cyberattaques-se-multiplient-en-cette-fin-d-annee_8348294.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 09:35:43 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Guerre en Ukraine : le Philharmonique de Vienne défend le choix controversé d'un chef d'orchestre russe pour son concert du Nouvel An",
+      "summary": "En raison de cette décision, le diffuseur public ukrainien a annoncé qu'il ne diffuserait pas le spectacle pour la première fois depuis 2014.",
+      "link": "https://www.franceinfo.fr/monde/nouvel-an-2026/guerre-en-ukraine-le-philharmonique-de-vienne-defend-le-choix-controverse-d-un-chef-d-orchestre-russe-pour-son-concert-du-nouvel-an_8348933.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 09:31:29 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "REPORTAGE. \"C'est le peuple qui souffre et c'est terrible\" : à Miami, les timides critiques de la communauté cubaine après les frappes américaines sur La Havane",
+      "summary": "Alors que la communauté internationale appelle à ne pas continuer les attaques contre Cuba, les ressortissants cubains installés aux États-Unis ont des réactions divergentes face à l'intervention de leur président.",
+      "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/reportage-c-est-le-peuple-qui-souffre-et-c-est-terrible-a-miami-la-communaute-cubaine-divisee-apres-la-frappe-de-donald-trump-sur-la-havane_8349440.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 09:17:04 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "\"C'est le peuple qui souffre et c'est terrible\" : à Miami, les timides critiques de la communauté cubaine après les frappes américaines sur La Havane",
+      "summary": "Alors que la communauté internationale appelle à ne pas continuer les attaques contre Cuba, les ressortissants cubains installés aux États-Unis ont des réactions divergentes face à l'intervention de leur président.",
+      "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/reportage-c-est-le-peuple-qui-souffre-et-c-est-terrible-a-miami-la-communaute-cubaine-divisee-apres-la-frappe-de-donald-trump-sur-la-havane_8349440.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 09:17:04 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Frappes américaines à Cuba, isolement diplomatique des États-Unis... Le \"8h30 franceinfo\" de Florian Louis",
+      "summary": "Florian Louis, historien, spécialiste des relations internationales est l'invité du \"8h30 franceinfo\" du mercredi 30 décembre 2026.",
+      "link": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/frappes-americaines-a-cuba-isolement-diplomatique-des-etats-unis-le-8h30-franceinfo-de-florian-louis_8314806.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 09:12:33 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "Guerre en Ukraine : Volodymyr Zelensky alerte sur une \"attaque massive\" russe avant la trêve du Nouvel An",
+      "summary": "Un nouveau cessez-le-feu est prévu du 31 décembre au 2 janvier pour le Nouvel An. Mais avant son entrée en vigueur, le président ukrainien affirme que Moscou a préparé \"environ 70 missiles\" pour frapper son voisin.",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 08:59:42 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "Prévoir la météo jusqu'à un mois à l'avance : les nouvelles promesses de l'intelligence artificielle",
+      "summary": "Mieux anticiper la trajectoire des cyclones ou l'arrivée des canicules : l'intelligence artificielle a permis de nouvelles avancées en 2026. Reste à savoir si elle pourra nous aider à anticiper les conséquences du réchauffement climatique. Troisième volet de notre série \"le monde et vous\" consacrée aux progrès scientifiques permis par l'IA.",
+      "link": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/prevoir-la-meteo-jusqu-a-un-mois-a-l-avance-les-nouvelles-promesses-de-l-intelligence-artificielle_8314791.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 08:58:53 +0100",
+      "category": "France"
+    },
+    {
+      "title": "\"Il n'y a rien à attendre de cet homme\", estime l'avocate de la mère de Mathis, disparu en 2011 à Caen",
+      "summary": "Sylvain Jouanneau a été renvoyé devant la cour d'assises pour le meurtre de son fils. Il n'y a \"aucun intérêt\" pour lui à parler, estime mardi sur ICI Normandie Aline Lebret, avocate de la mère. Notamment parce qu'\"avouer nécessiterait de s'expliquer\".",
+      "link": "https://www.franceinfo.fr/societe/justice/proces-jouanneau/il-n-y-a-rien-a-attendre-de-cet-homme-estime-l-avocate-de-la-mere-de-mathis-disparu-en-2011-a-caen_8349581.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 08:58:01 +0100",
+      "category": "France"
+    },
+    {
+      "title": "L'économiste Paul Jorion, qui avait anticipé la crise financière de 2008, est mort",
+      "summary": "Paul Jorion avait prévu dans un livre la crise des subprimes aux Etats-Unis. \"Il s'est éteint mardi à Vannes des suites d'un cancer\", a annoncé son fils, Sylvestre Sbille.",
+      "link": "https://www.franceinfo.fr/economie/l-economiste-paul-jorion-qui-avait-anticipe-la-crise-de-2008-est-mort_8349059.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 08:55:07 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "La loi anti-déforestation de l'UE est \"une victoire historique\", salue l'ONG Mighty Earth, qui estime que \"l'Europe envoie un signal fort\"",
+      "summary": "Ce texte interdit la commercialisation en Europe de matières premières issues de terres déforestées après 2020. Elle entre en application mercredi pour les grandes entreprises et à partir du 30 juin pour les petites.",
+      "link": "https://www.franceinfo.fr/environnement/crise-climatique/forets/la-loi-anti-deforestation-de-l-ue-est-une-victoire-historique-salue-l-ong-mighty-earth-qui-estime-que-l-europe-envoie-un-signal-fort_8349563.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 08:39:05 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "La loi anti-déforestation de l'UE est \"une victoire historique\", salue l'ONG Mighty Earth, qui estime que \"l'Europe envoie un signal fort\"",
+      "summary": "Ce texte interdit la commercialisation en Europe de matières premières issues de terres déforestées après 2020. Elle entre en application mercredi pour les grandes entreprises et à partir du 30 juin pour les petites.",
+      "link": "https://www.franceinfo.fr/environnement/crise-climatique/forets/la-loi-anti-deforestation-de-l-ue-est-une-victoire-historique-salue-l-ong-mighty-earth-qui-estime-que-l-europe-envoie-un-signal-fort_8349563.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 08:39:05 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Frappes russes en Ukraine : pas de répit avant la trêve",
+      "summary": "Alors que l'Ukraine s'inquiète d'un effritement du soutien international à cause des frappes américaines à Cuba, la Russie et l'Ukraine vont s'échanger 700 prisonniers le 30 et le 31 décembre. Le pays alerte aussi sur une intensification des frappes russes avant le début d'une trêve pour le Nouvel An.",
+      "link": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/frappes-russes-en-ukraine-pas-de-repit-avant-la-treve_8349557.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 08:38:59 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "Derrière les frappes américaines sur Cuba, les ambitions économiques de Donald Trump",
+      "summary": "Tourisme, immobilier, exploitation du cobalt : les intérêts économiques de Donald Trump et de son entourage à Cuba pourraient expliquer l'empressement du président américain, au risque de compromettre les négociations avec le régime cubain.",
+      "link": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/derriere-les-frappes-americaines-sur-cuba-les-ambitions-economiques-de-donald-trump_8314824.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 08:26:36 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "Cyril Hanouna devient la personnalité télé préférée des Français, selon le classement du \"Figaro TV Magazine\"",
+      "summary": "Karine Le Marchand (M6) et Jean-Luc Reichmann (TF1) complètent le podium, alors que Cyril Féraud (France Télévisions), leader en 2025, rétrograde à la quatrième place.",
+      "link": "https://www.franceinfo.fr/culture/tv/cyril-hanouna-devient-la-personnalite-tele-preferee-des-francais-selon-le-classement-du-figaro-tv-magazine_8349512.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 08:25:58 +0100",
+      "category": "France"
+    },
+    {
+      "title": "\"On sent qu'il n’y a plus d'espoir\" : le frère de Christophe Gleizes témoigne et lance un appel à l\"aide au PSG",
+      "summary": "L'attente est \"insupportable et elle est de longue haleine\", raconte Maxime Gleizes, mercredi sur France Inter. Le journaliste français Christophe Gleizes a été arrêté en Algérie en mai 2024 puis condamné en 2025 à sept ans de prison pour \"apologie du terrorisme\"",
+      "link": "https://www.franceinfo.fr/culture/livres/emprisonnement-du-journaliste-christophe-gleizes-en-algerie/il-va-bien-mais-on-sent-qu-il-n-y-a-plus-d-espoir-se-desole-le-frere-de-christophe-gleizes-detenu-en-algerie_8349554.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 08:15:41 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Édito. Les derniers vœux d’Emmanuel Macron ou le premier jour du reste de sa vie",
+      "summary": "Emmanuel Macron s’apprête à présenter ses derniers vœux aux Français, l’occasion de défendre le bilan de ses deux mandats sans tomber dans la nostalgie. À 49 ans, le chef de l’État doit aussi songer à son avenir après l’Élysée.",
+      "link": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-les-derniers-v-ux-d-emmanuel-macron-ou-le-premier-jour-du-reste-de-sa-vie_8314839.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 08:10:02 +0100",
+      "category": "La droite en France"
+    },
+    {
+      "title": "Cuba : A l'ONU, les États-Unis sur le banc des accusés",
+      "summary": "Après les frappes menées contre Cuba le 28 décembre 2026, les États-Unis apparaissent particulièrement isolés sur la scène internationale. Alors que la quasi-totalité des pays ont dénoncé l'attaque américaine, le Conseil de sécurité de l'ONU s'est transformé en tribunal ce 29 décembre.",
+      "link": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/cuba-a-l-onu-les-etats-unis-sur-le-banc-des-accuses_8349524.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 08:06:19 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "Surconsommation, déconnexion, discours trop lisses... 2026, l’année du ras-le-bol pour les influenceurs",
+      "summary": "Longtemps enviés pour leur train de vie, les influenceurs sont désormais vivement critiqués sur les réseaux. Entre étalage de richesses, multiplication des placements de produits et perte de spontanéité, leur modèle est de plus en plus remis en question.",
+      "link": "https://www.franceinfo.fr/replay-radio/l-il-de-marion/surconsommation-deconnexion-discours-trop-lisses-2026-l-annee-du-ras-le-bol-pour-les-influenceurs_8314869.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 08:06:08 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "Près de 190 millions d’entrées au cinéma vendues en 2026 en France, meilleure année depuis 2019",
+      "summary": "Dans le top 10 du box-office français figurent une majorité de films américains, mais aussi trois productions françaises.",
+      "link": "https://www.franceinfo.fr/culture/cinema/cinema-pres-de-190-millions-d-entrees-vendues-en-2026-en-france-meilleure-annee-depuis-2019_8349533.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 08:02:08 +0100",
+      "category": "France"
+    },
+    {
+      "title": "\"C'était inévitable\" : pourquoi des policiers redoutaient la cavale de Mouez Kattoursi après sa remise en liberté surveillée",
+      "summary": "L'homme, considéré comme l'un des principaux narcotrafiquants français, est introuvable depuis plusieurs jours. Au grand dam de policiers qui redoutaient ce scénario.",
+      "link": "https://www.franceinfo.fr/societe/drogue/c-etait-inevitable-pourquoi-ces-policiers-redoutaient-la-cavale-du-narcotrafiquant-mouez-kattoursi_8349506.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 08:01:30 +0100",
+      "category": "France"
+    },
+    {
+      "title": "DIRECT. Frappes américaines à Cuba : les Etats-Unis sont en pourparlers avec l'île, affirme Donald Trump",
+      "summary": "Le président américain a assuré mardi soir que son secrétaire d'Etat, Marco Rubio, parlait \"quotidiennement\", voire \"une fois par heure\", à des responsables cubains.",
+      "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 08:01:23 +0000",
+      "category": "Monde"
+    },
+    {
+      "title": "\"En une heure, il gagne 10 000 dollars\" : nouveaux soupçons de paris frauduleux sur Polymarket après les frappes américaines sur Cuba",
+      "summary": "Un homme attire particulièrement les soupçons : il a parié un millier de dollars quelques minutes seulement avant l'annonce officielle de la Maison Blanche. Explications.",
+      "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/nouveaux-soupcons-de-paris-frauduleux-sur-polymarket-apres-les-frappes-americaines-sur-cuba_8349518.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 08:00:35 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "\"En une heure, il gagne 10 000 dollars\" : nouveaux soupçons de paris frauduleux sur Polymarket après les frappes américaines sur Cuba",
+      "summary": "Un homme attire particulièrement les soupçons : il a parié un millier de dollars quelques minutes seulement avant l'annonce officielle de la Maison Blanche. Explications.",
+      "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/nouveaux-soupcons-de-paris-frauduleux-sur-polymarket-apres-les-frappes-americaines-sur-cuba_8349518.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 08:00:35 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Une entreprise sur deux cotée à la bourse de Paris a un actionnariat étranger",
+      "summary": "La bourse de Paris ne connaît pas le French bashing. Une étude montre qu’un peu plus de la moitié des fleurons du CAC 40 sont aujourd’hui détenus par des investisseurs non-résidents en France.",
+      "link": "https://www.franceinfo.fr/replay-radio/le-brief-eco/une-entreprise-sur-deux-cotee-a-la-bourse-de-paris-a-un-actionnariat-etranger_8321400.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 07:55:04 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "\"On ne sait pas ce qui sera versé\" : un an après l'incendie de Crans-Montana, le casse-tête de l'indemnisation des victimes",
+      "summary": "Après l'incendie du bar Le Constellation, qui a fait 41 morts et 115 blessés, l'indemnisation des victimes et de leurs proches devrait s'élever à plusieurs centaines de millions de francs suisses, bien au-delà des sommes couvertes par les assurances.",
+      "link": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/on-ne-se-sait-pas-ce-qui-sera-verse-un-an-apres-l-incendie-de-crans-montana-le-casse-tete-de-l-indemnisation-des-victimes_8335173.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 07:21:54 +0100",
+      "category": "France"
+    },
+    {
+      "title": "\"Le format papier résiste à l'envahisseur du numérique\" : les cartes de vœux s'offrent une seconde jeunesse",
+      "summary": "À l'heure des SMS et des réseaux sociaux, la carte de vœux physique est de plus en plus plébiscitée. Près d'un Français sur deux compte en offrir une en 2026.",
+      "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-le-format-papier-resiste-a-l-envahisseur-du-numerique-les-cartes-de-v-ux-s-offrent-une-seconde-jeunesse_8321415.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 07:19:34 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Scènes de liesse ou de panique, hélicoptères militaires américains… Attention à ces fausses images publiées après les frappes sur Cuba",
+      "summary": "Très rapidement après l'attaque américaine sur le port de La Havane, de fausses vidéos et photos soi-disant tournées à Cuba ont circulé sur les réseaux sociaux. De vieilles images sorties de leur contexte.",
+      "link": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-scenes-de-liesse-ou-de-panique-helicopteres-militaires-americains-attention-a-ces-fausses-images-publiees-apres-les-frappes-sur-cuba_8314851.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 06:49:30 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Cancer du sein : l'arrêté concernant la prise en charge de la dermopigmentation réparatrice paru au Journal officiel",
+      "summary": "Cet arrêté faisait partie des derniers à devoir être publiés, deux ans après le vote de la loi en février 2025 qui vise à améliorer la prise en charge du cancer du sein.",
+      "link": "https://www.franceinfo.fr/sante/cancer/cancer-du-sein-l-arrete-concernant-la-prise-en-charge-de-la-dermopigmentation-reparatrice-paru-au-journal-officiel_8349434.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 06:39:25 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Deauville vote en faveur d'une taxe sur les résidences secondaires vides",
+      "summary": "Pour lutter contre les logements vacants, le conseil municipal de Deauville (Calvados) a voté l'instauration d'une taxe sur les logements secondaires inoccupés, révèle mardi ICI Normandie. Il y en a près de 200 dans une année, dans la commune de 3 500 habitants.",
+      "link": "https://www.franceinfo.fr/economie/immobilier/deauville-vote-en-faveur-d-une-taxe-sur-les-residences-secondaires-vides_8349098.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 06:28:17 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "Les sites de l'Assemblée nationale et des élections législatives piratés",
+      "summary": "Les deux sites ont été l'objet d'une cyberattaque dans la nuit de mardi à mercredi et sont depuis inaccessibles.",
+      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates_8349425.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 06:21:43 +0100",
+      "category": "Politique"
+    },
+    {
+      "title": "Les sites de l'Assemblée nationale et des élections législatives piratés",
+      "summary": "Les deux sites ont été l'objet d'une cyberattaque dans la nuit de mardi à mercredi et sont depuis inaccessibles.",
+      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates_8349425.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 06:21:43 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Mondial de foot féminin, Coupe du monde masculine de rugby, Tour de France... Les événements sportifs à ne pas louper en 2027",
+      "summary": "Avec de nombreuses compétitions de grande ampleur, le calendrier sportif 2027 promet d'être riche en émotions.",
+      "link": "https://www.franceinfo.fr/sports/cyclisme/mondial-de-foot-feminin-coupe-du-monde-masculine-de-rugby-tour-de-france-les-evenements-sportifs-a-ne-pas-louper-en-2027_8331786.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 06:00:01 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Thermostat obligatoire dans les logements neufs, hausse du prix du gaz, revalorisation des pensions de retraite… Ce qui change en janvier",
+      "summary": "Chaque début d'année marque l'entrée en vigueur de nouvelles mesures affectant directement le quotidien et le budget des Français.",
+      "link": "https://www.franceinfo.fr/economie/pouvoir-achat/thermostat-obligatoire-dans-les-logements-neufs-hausse-du-prix-du-gaz-revalorisation-des-pensions-de-retraite-ce-qui-change-en-janvier_8338436.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 05:59:03 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "Thermostat obligatoire dans les logements neufs, hausse du prix du gaz, revalorisation des pensions de retraite… Ce qui change en janvier",
+      "summary": "Chaque début d'année marque l'entrée en vigueur de nouvelles mesures affectant directement le quotidien et le budget des Français.",
+      "link": "https://www.franceinfo.fr/economie/pouvoir-achat/thermostat-obligatoire-dans-les-logements-neufs-hausse-du-prix-du-gaz-revalorisation-des-pensions-de-retraite-ce-qui-change-en-janvier_8338436.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 05:59:03 +0100",
+      "category": "France"
+    },
+    {
+      "title": "\"Cuba n'occupe plus la place qu'elle occupait autrefois\" : quels sont les liens entre la Russie, la Chine et l'île visée par des frappes américaines ?",
+      "summary": "Les alliés idéologiques de La Havane ont affiché leur soutien après l'attaque menée par les Etats-Unis. Mais cette intervention, en dehors du droit international, pourrait légitimer leurs propres velléités d'expansion en Ukraine ou à Taïwan.",
+      "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-n-occupe-plus-la-place-qu-elle-occupait-autrefois-quels-sont-les-liens-entre-la-russie-la-chine-et-l-ile-visee-par-des-frappes-americaines_8348630.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 05:58:11 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "\"Cuba n'occupe plus la place qu'elle occupait autrefois\" : quels sont les liens entre la Russie, la Chine et l'île visée par des frappes américaines ?",
+      "summary": "Les alliés idéologiques de La Havane ont affiché leur soutien après l'attaque menée par les Etats-Unis. Mais cette intervention, en dehors du droit international, pourrait légitimer leurs propres velléités d'expansion en Ukraine ou à Taïwan.",
+      "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-n-occupe-plus-la-place-qu-elle-occupait-autrefois-quels-sont-les-liens-entre-la-russie-la-chine-et-l-ile-visee-par-des-frappes-americaines_8348630.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Wed, 30 Dec 2026 05:58:11 +0100",
+      "category": "France"
+    },
+    {
+      "title": "La Chine part à la conquête des sports d'hiver",
+      "summary": "En Chine, le ski connaît un essor spectaculaire. Le pays compte déjà 748 stations et 26 millions de skieurs, encouragés par les subventions publiques et la gratuité pour certains écoliers. Pékin veut désormais démocratiser les sports d’hiver, mais aussi former de futurs champions capables de briller aux Jeux olympiques.",
+      "link": "https://www.franceinfo.fr/monde/chine/la-chine-part-a-la-conquete-des-sports-d-hiver_8349077.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 23:12:17 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "\"C'est la période la plus critique pour nous\" : après Noël, le difficile tri des 20 000 tonnes de papier cadeau",
+      "summary": "Attention aux erreurs de tri quand vous jetez vos papiers cadeaux de Noël, car pas moins de 20 000 tonnes partent à la poubelle, mais tout ne se recycle pas. Du déballage au recyclage, nous retraçons l'itinéraire de votre emballage.",
+      "link": "https://www.franceinfo.fr/economie/c-est-la-periode-la-plus-critique-pour-nous-apres-noel-le-difficile-tri-des-20-000-tonnes-de-papier-cadeau_8349080.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 23:09:58 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "Moyens de paiement : les Français utilisent-ils encore les chèques ?",
+      "summary": "Votre chéquier vit-il ses dernières heures ? L’État supprime petit à petit ce moyen de paiement. Il faut dire que chaque titre encaissé lui coûte 2,50 euros. Plusieurs communes ont pris les devants et interdisent certains paiements par chèque. Ce geste qu'on connaît presque tous va peut-être bientôt tomber aux oubliettes.",
+      "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/moyens-de-paiement-les-francais-utilisent-ils-encore-les-cheques_8349062.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 23:09:14 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "VIDEO. \"On commençait à avoir très chaud\" : le témoignage des passagers du TGV Paris-Toulon retardé de 8 heures",
+      "summary": "Les 450 passagers d'un TGV Paris-Toulon ont mis 12 heures pour arriver à destination au lieu des quatre heures normalement prévues. Ils se sont retrouvés bloqués toute la nuit à cause d'une panne alors que le trafic est resté très fortement perturbé mardi 29 décembre entre la capitale et le Sud-Est.",
+      "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-commencait-a-avoir-tres-chaud-le-temoignage-des-passagers-du-tgv-paris-toulon-retarde-de-heures_8348984.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 23:07:11 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "Les images spectaculaires de la dernière éruption du volcan Kilauea à Hawaï",
+      "summary": "Le volcan Kilauea, situé sur la Grande-Île d’Hawaï, est entré en éruption pour la 59e fois en deux ans, lundi 28 décembre. L’épisode éruptif est terminé, mais un prochain est à prévoir dans les semaines à venir selon les experts.",
+      "link": "https://www.franceinfo.fr/environnement/catastrophes-naturelles/eruptions-volcaniques/les-images-spectaculaires-de-la-derniere-eruption-du-volcan-kilauea-a-hawai_8349110.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 22:59:44 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "Les résolutions du Nouvel An marchent plus souvent qu'on ne le croit, selon une étude",
+      "summary": "Selon cette étude, six personnes sur dix continuent à respecter leurs engagements au bout de douze mois.",
+      "link": "https://www.franceinfo.fr/monde/nouvel-an-2026/les-resolutions-du-nouvel-an-marchent-plus-souvent-qu-on-ne-le-croit-selon-une-etude_8348936.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 22:57:07 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "Le jeu vidéo de navigation Virtual Regatta victime d'une cyberattaque, des données personnelles des joueurs dérobées",
+      "summary": "L'éditeur du jeu explique que les adresses mails, pseudos ou encore le pays d'origine des joueurs ont été copiés. La cyberattaque a eu lieu entre dimanche et lundi.",
+      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-jeu-video-de-navigation-virtual-regatta-victime-d-une-cyberattaque-des-donnees-personnelles-des-joueurs-derobees_8349047.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 21:30:33 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Mort d'une fillette sur un manège à La Grande-Motte : trois personnes mises en examen pour homicide involontaire",
+      "summary": "A l'issue de leur garde à vue, la gérante du manège, son conjoint et une employée mineure ont été mis en examen, annonce le parquet. Les deux adultes sont placés sous contrôle judiciaire.",
+      "link": "https://www.franceinfo.fr/faits-divers/mort-d-une-fillette-sur-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-pour-homicide-involontaire_8348990.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 20:32:21 +0100",
+      "category": "France"
+    },
+    {
+      "title": "C'est Benjamin... au Royal Palace à Kirwiller",
+      "summary": "C'est Benjamin, de franceinfo ! Notre reporter Benjamin Illy part à la rencontre des Français jusqu'au deuxième tour de la présidentielle. Aujourd'hui, pour les fêtes, il est au cabaret Royal Palace de Kirwiller (Bas-Rhin).",
+      "link": "https://www.franceinfo.fr/elections/c-est-benjamin-au-royal-palace-a-kirwiller_8343272.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 20:00:02 +0100",
+      "category": "Politique"
+    },
+    {
+      "title": "Après la fermeture définitive du BHV, son président sera jugé en 2027 pour travail dissimulé",
+      "summary": "Karl-Stéphane Cottendin est suspecté par la justice \"d'avoir employé plusieurs salariés dissimulés sans établir de déclarations préalables à l'embauche\".",
+      "link": "https://www.franceinfo.fr/economie/entreprises/apres-la-fermeture-definitive-du-bhv-son-president-sera-juge-en-2027-pour-travail-dissimule_8348888.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 18:57:06 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "Bunker, réservoirs d'eau, groupes électrogènes... Les travaux dans la villa de Sam Altman alimentent les fantasmes sur une apocalypse liée à l'IA",
+      "summary": "Selon la presse américaine, le dirigeant d'OpenAI fait installer dans sa résidence californienne des équipements permettant l'autonomie énergétique. Une nouvelle qui alimente les spéculations sur les dégâts que causerait le développement incontrôlé de l'intelligence artificielle.",
+      "link": "https://www.franceinfo.fr/internet/bunker-reservoirs-d-eau-groupes-electrogenes-les-travaux-dans-la-villa-de-sam-altman-alimentent-les-fantasmes-sur-une-apocalypse-liee-a-l-ia_8348612.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 17:30:24 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Les douanes saisissent près de 300 000 produits dangereux au port de Marseille",
+      "summary": "Parmi les objets considérés comme dangereux, la douane explique mardi avoir saisi des jouets pour enfant ou encore des sèche-cheveux \"non conformes\".",
+      "link": "https://www.franceinfo.fr/economie/commerce/les-douanes-saisissent-pres-de-300-000-produits-dangereux-au-port-de-marseille_8348810.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 17:27:14 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "Les prix des TGV Inoui vont augmenter de 1,5% en 2027, aucune augmentation pour les Ouigo",
+      "summary": "Les prix des billets seront ainsi maintenus en dessous du niveau de l'inflation pour la cinquième année consécutive, assure la SNCF.",
+      "link": "https://www.franceinfo.fr/economie/transports/sncf/les-prix-des-tgv-inoui-vont-augmenter-de-1-5-en-2027-aucune-augmentation-pour-les-ouigo_8348726.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 16:53:28 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "\"Des maisons complètement inhabitables\" : le changement climatique fait grimper le prix des assurances habitations",
+      "summary": "Les coûts des dégradations liés aux climats, notamment les sécheresses, ont coûté 7 milliards d'euros en 2026 sur le ministère de l'Economie. Pour les amortir, les assureurs vont augmenter leurs tarifs.",
+      "link": "https://www.franceinfo.fr/environnement/crise-climatique/des-maisons-completement-inhabitables-le-changement-climatique-fait-grimper-le-prix-des-assurances-habitations_8348672.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 16:45:14 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "Les réactions politiques françaises aux frappes américaines à Cuba",
+      "summary": "En appelant à la retenue et au respect du droit international après l’attaque contre Cuba, Emmanuel Macron s’est attiré les foudres de Donald Trump. En France, ses opposants lui reprochent au contraire son manque de fermeté.",
+      "link": "https://www.franceinfo.fr/politique/les-reactions-politiques-francaises-aux-frappes-americaines-a-cuba_8348708.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 16:00:14 +0100",
+      "category": "La droite en France"
+    },
+    {
+      "title": "Maisons fissurées : la liste des communes reconnues en état de catastrophe naturelle s'allonge",
+      "summary": "En raison de la sécheresse de l'été dernier, des fissures sur les murs de nombreuses maisons sont apparues. En conséquence, une nouvelle liste figurant dans un arrêté reconnaît l'état de catastrophe naturelle dans plus de 2 000 communes en France, ce qui pourrait permettre aux propriétaires d'être indemnisés.",
+      "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/maisons-fissurees-la-liste-des-communes-reconnues-en-etat-de-catastrophe-naturelle-s-allonge_8348666.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 15:59:16 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "Jusqu'à 1 300 euros de régularisation : près d'Orléans, des habitants réclament des explications sur leurs factures d'eau",
+      "summary": "C'est un coup de massue pour des centaines de foyers près d'Orléans. Certains vont devoir payer jusqu'à 1 300 euros de facture d'eau à cause d'une régularisation, après un bug des compteurs et des relevés automatiques en panne depuis 2024.",
+      "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/jusqu-a-1-300-euros-de-regularisation-pres-d-orleans-des-habitants-reclament-des-explications-sur-leurs-factures-d-eau_8348645.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 15:12:36 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "Les prix de certains paquets de cigarettes vont augmenter au 1er janvier, jusqu'à 1,40 euro de hausse à prévoir",
+      "summary": "Le programme national de lutte contre le tabagisme 2023-2027 prévoit un prix du paquet de cigarettes de minimum 13 euros pour la nouvelle année.",
+      "link": "https://www.franceinfo.fr/economie/les-prix-de-certains-paquets-de-cigarettes-vont-augmenter-au-1er-janvier-jusqu-a-1-40-euro-de-hausse-a-prevoir_8348585.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 14:38:49 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle",
+      "summary": "La date limite de dépôt des parrainages a été avancée d'une semaine, après le décalage des dates de l'élection présidentielle. Elle est désormais fixée au 5 mars 2027.",
+      "link": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 10:47:32 +0100",
+      "category": "Politique"
+    },
+    {
+      "title": "Frappes américaines à Cuba, présidentielle 2027... Le 8h30 franceinfo d'Aleksandar Nikolic",
+      "summary": "Aleksandar Nikolic, député européen et porte-parole du Rassemblement national est l'invité du \"8h30 franceinfo\" mardi 29 décembre.",
+      "link": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/frappes-americaines-a-cuba-presidentielle-2027-le-8h30-franceinfo-d-aleksandar-nikolic_8314809.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 09:21:56 +0100",
+      "category": "La droite en France"
+    },
+    {
+      "title": "REPORTAGE. \"Un des axes majeurs dans les prochains mois\" : après les frappes à Cuba, ces militants de gauche craignent la \"soumission\" de la France face aux Etats-Unis avant la présidentielle",
+      "summary": "Plus de 5 000 personnes étaient présentes sur la place de la République, à Paris, d'après le Parti communiste français, à l'initiative d'une mobilisation, lundi, aux côtés de la France insoumise. Dans la foule, des Cubains, mais aussi beaucoup de Français qui se sentaient directement concernés.",
+      "link": "https://www.franceinfo.fr/politique/parti-communiste-francais/la-question-de-la-soumission-face-aux-etats-unis-est-un-des-axes-majeurs-dans-les-prochains-mois-apres-les-frappes-a-cuba-ces-militants-de-gauche-s-interrogent-avant-la-presidentielle-en-france_8348168.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 08:46:06 +0100",
+      "category": "La droite en France"
+    },
+    {
+      "title": "\"La preuve que notre réaction n'est pas si anodine\" : après les critiques de Donald Trump, l'entourage d'Emmanuel Macron défend une position \"très claire\" sur Cuba",
+      "summary": "Après les frappes américaines sur La Havane, le président américain a appelé le chef de l'Etat à \"se concentrer\" sur la France plutôt que sur Cuba.",
+      "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/la-preuve-que-notre-reaction-n-est-pas-si-anodine-apres-les-critiques-de-donald-trump-l-entourage-d-emmanuel-macron-defend-une-position-tres-claire-sur-cuba_8348234.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 08:23:24 +0100",
+      "category": "Politique"
+    },
+    {
+      "title": "Édito. Après les frappes américaines à Cuba, Emmanuel Macron pris entre deux feux de critiques",
+      "summary": "En appelant à la retenue et au respect du droit international après l’attaque contre Cuba, Emmanuel Macron s’est attiré les foudres de Donald Trump. En France, ses opposants lui reprochent au contraire son manque de fermeté.",
+      "link": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-apres-les-frappes-americaines-a-cuba-emmanuel-macron-pris-entre-deux-feux-de-critiques_8314842.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Tue, 29 Dec 2026 08:10:02 +0100",
+      "category": "La droite en France"
+    },
+    {
+      "title": "Raphaël Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Poutine après les violations de l'espace aérien finlandais",
+      "summary": "\"Ceux qui font aujourd'hui mine de ne pas voir les attaques russes contre nos nations ne sont pas aptes à diriger un pays comme le nôtre\", ajoute le candidat de Place publique.",
+      "link": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Sun, 27 Dec 2026 17:59:02 +0100",
+      "category": "Politique"
+    },
+    {
+      "title": "\"Je veux une France qui n'oublie aucun de ses territoires\" : en Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
+      "summary": "Le champion olympique de judo s'est exprimé samedi devant plus de 400 personnes à Bouliqui, aux Abymes.",
+      "link": "https://www.franceinfo.fr/sports/judo/teddy-riner/je-veux-une-france-qui-n-oublie-aucun-de-ses-territoires-en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting_8345795.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Sun, 27 Dec 2026 08:11:09 +0100",
+      "category": "Politique"
+    },
+    {
+      "title": "C'est Benjamin... en boîte de nuit à Kirrwiller",
+      "summary": "C'est Benjamin, de franceinfo ! Notre reporter @benjamin_illy part à la rencontre des Français jusqu'au deuxième tour de la présidentielle. Aujourd'hui, il passe la soirée en boîte de nuit à Kirrwiller avec des électeurs.",
+      "link": "https://www.franceinfo.fr/politique/c-est-benjamin-en-boite-de-nuit-a-kirrwiller_8343065.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Sat, 26 Dec 2026 10:00:02 +0100",
+      "category": "Politique"
+    },
+    {
+      "title": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
+      "summary": "Au fur et à mesure de sa vie publique, le candidat libéral à l'Elysée s'est constitué un réseau d'amis solide et dévoué, qui va devoir s'ouvrir aux récents soutiens, parmi lesquels on trouve, en dehors de la sphère politique, Patrick Sébastien.",
+      "link": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Sat, 26 Dec 2026 07:00:36 +0100",
+      "category": "Politique"
+    },
+    {
+      "title": "La course à la présidentielle des petits candidats",
+      "summary": "L’élection présidentielle approche à grands pas, et avec elle la course aux parrainages des petits candidats. Teddy Riner, Bruno Retailleau, Natacha Polony… Pour chacun d’entre eux, il faut être crédible, installer sa candidature dans le paysage avant qu’il ne soit trop tard.",
+      "link": "https://www.franceinfo.fr/elections/la-course-a-la-presidentielle-des-petits-candidats_8347433.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Mon, 28 Dec 2026 17:41:51 +0100",
+      "category": "Politique"
+    },
+    {
+      "title": "Dire que \"la France pourrait continuer à maintenir ses aides financières à destination de l'Ukraine, c'est tout simplement mentir\" affirme Gaëtan Dussausaye, porte-parole de la campagne du RN",
+      "summary": "Si Marine Le Pen est élue présidente, la France soutiendra Kiev \"par d'autres voies qui existent : les voies diplomatiques, les voies de formation militaire, les voies de logistique\", assure le député RN des Vosges, lundi sur France Inter.",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/dire-que-la-france-pourrait-continuer-a-maintenir-ses-aides-financieres-a-destination-de-l-ukraine-c-est-tout-simplement-mentir-affirme-gaetan-dussausaye-porte-parole-de-la-campagne-du-rn_8346875.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Mon, 28 Dec 2026 10:31:45 +0100",
+      "category": "La droite en France"
+    },
+    {
+      "title": "Un Français sur cinq est-il mal ou non inscrit sur les listes électorales, comme l'affirme la députée LFI Aurélie Trouvé ?",
+      "summary": "Selon la députée LFI Aurélie Trouvé, un Français sur cinq est mal ou non inscrit sur les listes électorales. Cette affirmation est vraie.",
+      "link": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/un-francais-sur-cinq-est-il-mal-ou-non-inscrit-sur-les-listes-electorales-comme-l-affirme-la-deputee-lfi-aurelie-trouve_8314464.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Fri, 25 Dec 2026 17:20:14 +0100",
+      "category": "Politique"
+    },
+    {
+      "title": "\"Je viens de 2026 et la situation est critique\" : François Hollande partage une vidéo de vœux aux allures de clip de campagne pour la présidentielle",
+      "summary": "Alors qu'il ne s'est pas encore prononcé sur une possible candidature à l'élection présidentielle, l'ancien chef de l'Etat a republié une vidéo de lui reprenant les codes de la saga \"Retour vers le futur\".",
+      "link": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Fri, 25 Dec 2026 15:15:38 +0100",
+      "category": "Politique"
+    },
+    {
+      "title": "Procurations, parrainages, plafond des dépenses de campagne… Que changent les nouvelles dates de l'élection présidentielle",
+      "summary": "Le bouleversement d'un calendrier électoral entraîne des changements comme de nouvelles dates limites pour les inscriptions sur les listes électorales ou les effets sur une potentielle dissolution.",
+      "link": "https://www.franceinfo.fr/elections/procurations-parrainages-plafond-des-depenses-de-campagne-que-changent-les-nouvelles-dates-de-l-election-presidentielle_8341868.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Fri, 25 Dec 2026 11:54:16 +0100",
+      "category": "Politique"
+    },
+    {
+      "title": "Colère des maires : plusieurs élus refusent la prime versée par l’État",
+      "summary": "À Sainte-Savine (Aude) le maire Arnaud Magloire (SE) a décidé de refuser la prime de 500 euros allouée aux maires pour protester contre les coupes budgétaires imposées aux communes. Cette démarche est soutenue par de nombreux élus à travers la France.",
+      "link": "https://www.franceinfo.fr/politique/colere-des-maires-plusieurs-elus-refusent-la-prime-versee-par-l-etat_8344061.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Fri, 25 Dec 2026 09:43:52 +0100",
+      "category": "La droite en France"
+    }
+  ]
 }
