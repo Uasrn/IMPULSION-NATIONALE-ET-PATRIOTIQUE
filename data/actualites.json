@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-31T11:43:16.176149+00:00",
+  "last_update": "2026-12-31T19:10:36.232123+00:00",
   "articles": [
     {
       "title": "La loi anti-fraude concernant les allocations chômage entre en vigueur",
@@ -10,68 +10,12 @@
       "category": "La droite en France"
     },
     {
-      "title": "La loi anti-fraude concernant les allocations chômage entre en vigueur",
-      "summary": "La loi adoptée en juin interdit le cumul de revenus issus d'activités illicites avec des allocations de chômage. Le montant des prestations peut être réduit à hauteur des revenus illicites perçus.",
-      "link": "https://www.franceinfo.fr/economie/emploi/chomage/la-loi-anti-fraude-concernant-les-allocations-chomage-entre-en-vigueur_8350577.html#xtor=RSS-3-%5Beconomie%5D",
-      "source": "Franceinfo",
-      "published": "Wed, 30 Dec 2026 23:36:51 +0100",
-      "category": "Économie"
-    },
-    {
-      "title": "\"Maison nuage\" : à Londres, une demeure rose bonbon mise en vente à 3 millions d'euros",
-      "summary": "C’est une maison rose perchée dans le nord de Londres (Royaume-Uni). On croirait habiter un nuage. Il s’agit du fruit de dix ans de travaux. Le prix va très vite vous faire redescendre sur terre : 3 millions d’euros.",
-      "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/maison-nuage-a-londres-une-demeure-rose-bonbon-mise-en-vente-a-3-millions-d-euros_8350535.html#xtor=RSS-3-%5Beconomie%5D",
-      "source": "Franceinfo",
-      "published": "Wed, 30 Dec 2026 22:53:50 +0100",
-      "category": "Économie"
-    },
-    {
       "title": "La ministre déléguée chargée de l'Apprentissage, Sabrina Roubache, a présenté sa démission à Emmanuel Macron",
       "summary": "La démission sera effective jeudi, annonce l'entourage d'Emmanuel Macron, confirmant une information du \"Parisien\".",
       "link": "https://www.franceinfo.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-a-emmanuel-macron_8350550.html#xtor=RSS-3-%5Bpolitique%5D",
       "source": "Franceinfo",
       "published": "Wed, 30 Dec 2026 22:52:46 +0100",
       "category": "Politique"
-    },
-    {
-      "title": "Baisse de la lecture, concurrence des écrans… Les librairies traversent une période difficile",
-      "summary": "Le livre est en crise. Les ventes ont baissé de 6,2% au premier semestre. Certaines librairies mettent la clé sous la porte, tandis que d'autres arrivent à survivre.",
-      "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/baisse-de-la-lecture-concurrence-des-ecrans-les-librairies-traversent-une-periode-difficile_8350505.html#xtor=RSS-3-%5Beconomie%5D",
-      "source": "Franceinfo",
-      "published": "Wed, 30 Dec 2026 22:39:38 +0100",
-      "category": "Économie"
-    },
-    {
-      "title": "La tempête Eric est \"à prendre au sérieux\", prévient Predict Services, la filiale \"risques\" de Météo-France",
-      "summary": "Alix Roumagnac, président de Predict Services, explique mercredi sur franceinfo que des rafales allant jusqu'à 130 km/h sont attendues, avec l'arrivée de la tempête Eric.",
-      "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-tempete-eric-est-a-prendre-au-serieux-previent-predict-services-la-filiale-risques-de-meteo-france_8350514.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Wed, 30 Dec 2026 21:44:27 +0100",
-      "category": "France"
-    },
-    {
-      "title": "Affaire des actions Hermès : LVMH annonce la fin des procédures judiciaires avec l'héritier Nicolas Puech",
-      "summary": "Nicolas Puech, arrière-petits-fils du fondateur d'Hermès, réclamait plus de 14 milliards d'euros au groupe de luxe français.",
-      "link": "https://www.franceinfo.fr/economie/entreprises/affaire-des-actions-hermes-lvmh-annonce-la-fin-des-procedures-judiciaires-avec-l-heritier-nicolas-puech_8350427.html#xtor=RSS-3-%5Beconomie%5D",
-      "source": "Franceinfo",
-      "published": "Wed, 30 Dec 2026 21:21:16 +0100",
-      "category": "Économie"
-    },
-    {
-      "title": "Tempête Eric : la circulation des trains interrompue en Normandie vendredi et le trafic perturbé dans d’autres régions",
-      "summary": "La SNCF annonce notamment la suspension de tous les trains en Normandie vendredi. En raison de la tempête, la circulation sera aussi perturbée en Bourgogne, ou encore dans les Pays de la Loire par exemple.",
-      "link": "https://www.franceinfo.fr/economie/transports/sncf/tempete-eric-la-circulation-des-trains-interrompue-en-normandie-vendredi-et-le-trafic-perturbe-dans-d-autres-regions_8350259.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Wed, 30 Dec 2026 18:31:22 +0100",
-      "category": "France"
-    },
-    {
-      "title": "\"Une cyberattaque généralement anodine\", mais qui peut en cacher d'autres : qu'est-ce qu'un \"défaçage\", le piratage qui a touché le site de l'Assemblée nationale ?",
-      "summary": "Ce type de cyberattaque, très visible, n'a généralement pas de conséquences pour les internautes et sert surtout à passer des messages politiques ou à marquer les esprits. Mais il peut cacher une infection plus grave.",
-      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-cyberattaque-generalement-anodine-mais-qui-peut-en-cacher-d-autres-qu-est-ce-qu-un-defacage-le-piratage-qui-a-touche-le-site-de-l-assemblee-nationale_8349947.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Wed, 30 Dec 2026 15:53:34 +0100",
-      "category": "France"
     },
     {
       "title": "\"Ça nous préoccupe\", \"il ne faut pas relâcher l'effort\" sur la détection des cyberattaques, reconnaît la ministre déléguée aux Armées",
@@ -87,14 +31,6 @@
       "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-enquete-ouverte-apres-le-piratage-des-sites-de-l-assemblee-nationale-et-des-elections-legislatives_8349896.html#xtor=RSS-3-%5Bpolitique%5D",
       "source": "Franceinfo",
       "published": "Wed, 30 Dec 2026 12:52:33 +0100",
-      "category": "Politique"
-    },
-    {
-      "title": "Les sites de l'Assemblée nationale et des élections législatives piratés",
-      "summary": "Les deux sites ont été l'objet d'une cyberattaque dans la nuit de mardi à mercredi et sont depuis inaccessibles.",
-      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates_8349425.html#xtor=RSS-3-%5Bpolitique%5D",
-      "source": "Franceinfo",
-      "published": "Wed, 30 Dec 2026 12:43:48 +0100",
       "category": "Politique"
     },
     {
@@ -114,68 +50,388 @@
       "category": "Politique"
     },
     {
-      "title": "Édito. Les derniers vœux d’Emmanuel Macron ou le premier jour du reste de sa vie",
-      "summary": "Emmanuel Macron s’apprête à présenter ses derniers vœux aux Français, l’occasion de défendre le bilan de ses deux mandats sans tomber dans la nostalgie. À 49 ans, le chef de l’État doit aussi songer à son avenir après l’Élysée.",
-      "link": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-les-derniers-v-ux-d-emmanuel-macron-ou-le-premier-jour-du-reste-de-sa-vie_8314839.html#xtor=RSS-3-%5Bpolitique%5D",
+      "title": "DIRECT. \"En dix ans, nous avons changé de monde\", déclare Emmanuel Macron pour ses derniers vœux du Nouvel An",
+      "summary": "Le chef de l'Etat ne peut pas se représenter en 2027 après deux mandats consécutifs, mais il n'exclut pas de revenir en 2032 ou plus tard.",
+      "link": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html#xtor=RSS-3-%5Bpolitique%5D",
       "source": "Franceinfo",
-      "published": "Wed, 30 Dec 2026 08:10:02 +0100",
+      "published": "Thu, 31 Dec 2026 20:06:36 +0100",
       "category": "La droite en France"
     },
     {
-      "title": "C'est Benjamin... au Royal Palace à Kirwiller",
-      "summary": "C'est Benjamin, de franceinfo ! Notre reporter Benjamin Illy part à la rencontre des Français jusqu'au deuxième tour de la présidentielle. Aujourd'hui, pour les fêtes, il est au cabaret Royal Palace de Kirwiller (Bas-Rhin).",
-      "link": "https://www.franceinfo.fr/elections/c-est-benjamin-au-royal-palace-a-kirwiller_8343272.html#xtor=RSS-3-%5Bpolitique%5D",
+      "title": "DIRECT. \"En dix ans, nous avons changé de monde\", déclare Emmanuel Macron pour ses derniers vœux du Nouvel An",
+      "summary": "Le chef de l'Etat ne peut pas se représenter en 2027 après deux mandats consécutifs, mais il n'exclut pas de revenir en 2032 ou plus tard.",
+      "link": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html#xtor=RSS-3-%5Bmonde%5D",
       "source": "Franceinfo",
-      "published": "Tue, 29 Dec 2026 20:00:02 +0100",
-      "category": "Politique"
-    },
-    {
-      "title": "\"Des maisons complètement inhabitables\" : le changement climatique fait grimper le prix des assurances habitations",
-      "summary": "Les coûts des dégradations liés aux climats, notamment les sécheresses, ont coûté 7 milliards d'euros en 2026 sur le ministère de l'Economie. Pour les amortir, les assureurs vont augmenter leurs tarifs.",
-      "link": "https://www.franceinfo.fr/environnement/crise-climatique/des-maisons-completement-inhabitables-le-changement-climatique-fait-grimper-le-prix-des-assurances-habitations_8348672.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Tue, 29 Dec 2026 16:45:14 +0100",
-      "category": "France"
-    },
-    {
-      "title": "Les réactions politiques françaises aux frappes américaines à Cuba",
-      "summary": "En appelant à la retenue et au respect du droit international après l’attaque contre Cuba, Emmanuel Macron s’est attiré les foudres de Donald Trump. En France, ses opposants lui reprochent au contraire son manque de fermeté.",
-      "link": "https://www.franceinfo.fr/politique/les-reactions-politiques-francaises-aux-frappes-americaines-a-cuba_8348708.html#xtor=RSS-3-%5Bpolitique%5D",
-      "source": "Franceinfo",
-      "published": "Tue, 29 Dec 2026 16:00:14 +0100",
-      "category": "La droite en France"
-    },
-    {
-      "title": "L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle",
-      "summary": "La date limite de dépôt des parrainages a été avancée d'une semaine, après le décalage des dates de l'élection présidentielle. Elle est désormais fixée au 5 mars 2027.",
-      "link": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html#xtor=RSS-3-%5Bpolitique%5D",
-      "source": "Franceinfo",
-      "published": "Tue, 29 Dec 2026 10:47:32 +0100",
-      "category": "Politique"
-    },
-    {
-      "title": "Frappes américaines à Cuba, présidentielle 2027... Le 8h30 franceinfo d'Aleksandar Nikolic",
-      "summary": "Aleksandar Nikolic, député européen et porte-parole du Rassemblement national est l'invité du \"8h30 franceinfo\" mardi 29 décembre.",
-      "link": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/frappes-americaines-a-cuba-presidentielle-2027-le-8h30-franceinfo-d-aleksandar-nikolic_8314809.html#xtor=RSS-3-%5Bpolitique%5D",
-      "source": "Franceinfo",
-      "published": "Tue, 29 Dec 2026 09:21:56 +0100",
-      "category": "La droite en France"
-    },
-    {
-      "title": "La majorité des catastrophes naturelles survenues en 2026 ont été causées par le réchauffement climatique d'origine humaine",
-      "summary": "\"La seule manière de stopper ces records et d'éviter de nombreuses morts et pertes économiques est d'arrêter de consommer des énergies fossiles\", estime le réseau de scientifiques WWA dans un rapport publié mardi.",
-      "link": "https://www.franceinfo.fr/environnement/crise-climatique/la-majorite-des-catastrophes-naturelles-survenues-en-2026-ont-ete-causees-par-le-rechauffement-climatique-d-origine-humaine_8348276.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Tue, 29 Dec 2026 08:41:26 +0100",
-      "category": "France"
-    },
-    {
-      "title": "DIRECT. Frappes américaines à Cuba : les Etats-Unis suggèrent à leurs ressortissants de quitter l'île",
-      "summary": "\"Les citoyens américains devraient envisager de quitter Cuba\", a écrit l'ambassade américaine sur le réseau social X.",
-      "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 12:39:41 +0100",
+      "published": "Thu, 31 Dec 2026 20:06:10 +0100",
       "category": "Monde"
+    },
+    {
+      "title": "\"Il sera dans l'action\" : suivez les derniers vœux du Nouvel An d'Emmanuel Macron",
+      "summary": "Le chef de l'Etat ne peut pas se représenter en 2027 après deux mandats consécutifs, mais il n'exclut pas de revenir en 2032 ou plus tard.",
+      "link": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 20:00:51 +0100",
+      "category": "France"
+    },
+    {
+      "title": "VIDEO. \"Le moment des choix arrive\" : Marine Le Pen forme des vœux \"d'espérance\" à cent jours de la présidentielle",
+      "summary": "La candidate du RN estime que l'élection présidentielle doit permettre à la France \"de sortir du déni coupable et de l'inertie exaspérante dans lesquels le pays est plongé\".\"",
+      "link": "https://www.franceinfo.fr/politique/marine-le-pen/video-le-moment-des-choix-arrive-marine-le-pen-forme-des-v-ux-d-esperance-a-cent-jours-de-la-presidentielle_8351768.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 19:53:44 +0100",
+      "category": "La droite en France"
+    },
+    {
+      "title": "\"Le moment des choix arrive\" : Marine Le Pen forme des vœux \"d'espérance\" à cent jours de la présidentielle",
+      "summary": "La candidate du RN estime que l'élection présidentielle doit permettre à la France \"de sortir du déni coupable et de l'inertie exaspérante dans lesquels le pays est plongé\".\"",
+      "link": "https://www.franceinfo.fr/politique/marine-le-pen/video-le-moment-des-choix-arrive-marine-le-pen-forme-des-v-ux-d-esperance-a-cent-jours-de-la-presidentielle_8351768.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 19:53:44 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
+      "summary": "Le Premier ministre invite les Françaises et les Français à la vigilance \"notamment lors des retours de réveillon\".",
+      "link": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 19:09:18 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Kim Jong-un pose entouré de milliers de soldats",
+      "summary": "Le dictateur nord-coréen Kim Jun-un apparaît dans une photo peu ordinaire entouré de milliers de militaires. Un cliché organisé lors de l’ouverture de la station de ski de Samjyon fraîchement construite le 24/12. La Corée du Nord, un des pays les plus fermés au monde cherche à développer le tourisme en attirant surtout des visiteurs chinois. Le rég",
+      "link": "https://www.franceinfo.fr/monde/coree-du-nord/kim-jong-un/kim-jong-un-pose-entoure-de-milliers-de-soldats_8351426.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 19:00:02 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "Des enquêtes ouvertes après des menaces de mort contre un leader du mouvement lycéen",
+      "summary": "Le parquet de Paris a confirmé l'information du journal \"Le Monde\" selon laquelle \"trois enquêtes ont été ouvertes (...) au préjudice de Nathanaël Combary\".",
+      "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/des-enquetes-ouvertes-apres-des-menaces-de-mort-contre-un-leader-du-mouvement-lyceen_8351570.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 18:53:03 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Un double carambolage fait une trentaine de blessés dont 10 graves sur l'A64 dans les Pyrénées-Atlantiques",
+      "summary": "Selon la gendarmerie, la météo a provoqué l'accident. Une partie de la circulation est totalement fermée entre Bayonne et Toulouse, après ce double carambolage survenu jeudi à hauteur de Lahontan (Pyrénées-Atlantiques).",
+      "link": "https://www.franceinfo.fr/faits-divers/accident/un-double-carambolage-fait-une-trentaine-de-blesses-dont-10-graves-sur-l-a64-dans-les-pyrenees-atlantiques_8351747.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 18:41:21 +0100",
+      "category": "France"
+    },
+    {
+      "title": "DIRECT. Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
+      "summary": "Le Premier ministre invite les Françaises et les Français à la vigilance \"notamment lors des retours de réveillon\".",
+      "link": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 18:38:57 +0000",
+      "category": "Monde"
+    },
+    {
+      "title": "EN IMAGES. Australie, Thaïlande, Inde... Le monde bascule peu à peu en 2027",
+      "summary": "Avant l'Afrique, l'Europe et l'Amérique, les continents océanien et asiatique ont déjà commencé à célébrer le passage à la nouvelle année. Tour d'horizon des festivités à travers le monde.",
+      "link": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/en-images-australie-thailande-inde-le-monde-bascule-peu-a-peu-en-2027_8351408.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 18:24:51 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "Australie, Thaïlande, Inde... Le monde bascule peu à peu en 2027",
+      "summary": "Avant l'Afrique, l'Europe et l'Amérique, les continents océanien et asiatique ont déjà commencé à célébrer le passage à la nouvelle année. Tour d'horizon des festivités à travers le monde.",
+      "link": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/en-images-australie-thailande-inde-le-monde-bascule-peu-a-peu-en-2027_8351408.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 18:24:51 +0100",
+      "category": "France"
+    },
+    {
+      "title": "La France atteint un nouveau record de surpopulation carcérale avec 91 606 détenus au 1er décembre",
+      "summary": "La densité carcérale s'élève à 144,3% dans la France entière, rapporte France Inter.",
+      "link": "https://www.franceinfo.fr/societe/prisons/la-france-atteint-un-nouveau-record-de-surpopulation-carcerale-avec-91-606-detenus-au-1er-decembre_8351705.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 18:16:59 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Vents violents, transports perturbés, déplacements déconseillés... A quoi faut-il s'attendre au passage de la tempête Eric le 1er janvier ?",
+      "summary": "Six départements seront en vigilance orange en raison des fortes pluies attendues, cinq pour neige et verglas et cinquante-deux à cause du vent. Les rafales pourront atteindre 130 km/h entre la Bretagne et le Cotentin.",
+      "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/vents-violents-transports-perturbes-deplacements-deconseilles-a-quoi-faut-il-s-attendre-au-passage-de-la-tempete-eric-le-1er-janvier_8351105.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 18:01:12 +0100",
+      "category": "France"
+    },
+    {
+      "title": "En Hongrie, le Premier ministre appelle au calme après le meurtre \"horrible\" d'une fillette rom",
+      "summary": "Un homme de 56 ans a tiré au fusil de chasse dans la tête de la fillette \"sans avertissement\", selon Peter Magyar. Le chef du gouvernement a promis une enquête approfondie.",
+      "link": "https://www.franceinfo.fr/monde/europe/en-hongrie-le-premier-ministre-appelle-au-calme-apres-le-meurtre-horrible-d-une-fillette-rom_8351456.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 17:54:58 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "En Hongrie, le Premier ministre appelle au calme après le meurtre \"horrible\" d'une fillette rom",
+      "summary": "Un homme de 56 ans a tiré au fusil de chasse dans la tête de la fillette \"sans avertissement\", selon Peter Magyar. Le chef du gouvernement a promis une enquête approfondie.",
+      "link": "https://www.franceinfo.fr/monde/europe/en-hongrie-le-premier-ministre-appelle-au-calme-apres-le-meurtre-horrible-d-une-fillette-rom_8351456.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 17:54:58 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\"",
+      "summary": "Les premières rafales tempétueuses sont attendues au lever du jour sur l'ouest du pays, avec des pointes de 90 à 110 km/h dans les terres et jusqu'à 130 km/h sur les côtes bretonnes et normandes, accompagnées de fortes vagues.",
+      "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-le-vent-ou-la-pluie-inondation_8350940.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 17:38:51 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Fléchettes : un célèbre joueur vend 6 000 euros son orteil amputé conservé dans de la vodka",
+      "summary": "L'ancienne star britannique des \"darts\", Bobby George, gardait cet orteil dans un bocal, derrière son bar, depuis son amputation en 1999. Un admirateur l'a acquis pour quelque 5 000 livres, soit près de 6 000 euros. La somme sera reversée à une association d'aide aux malades du cancer.",
+      "link": "https://www.franceinfo.fr/monde/royaume-uni/une-legende-des-flechettes-vend-aux-encheres-son-orteil-ampute-conserve-dans-de-la-vodka_8351345.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 17:30:38 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "Plus de 11 millions de personnes ont visité les monuments nationaux de France en 2026, confirmant \"la solidité de leur réseau\"",
+      "summary": "L'Arc de triomphe est en tête des monuments nationaux les plus visités en 2026, suivi de l'abbaye du Mont-Saint-Michel. Pour la quatrième année consécutive, le réseau se maintient au-dessus des 11 millions de visiteurs, dans un contexte économique moins favorable.",
+      "link": "https://www.franceinfo.fr/culture/patrimoine/plus-de-11-millions-de-personnes-ont-visite-les-monuments-nationaux-de-france-en-2026-confirmant-la-solidite-de-leur-reseau_8351630.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 17:20:45 +0100",
+      "category": "France"
+    },
+    {
+      "title": "\"Une fois le premier coup parti, on ne sait pas comment ça peut tourner\" : à Cuba, la crainte de nouvelles frappes américaines",
+      "summary": "Donald Trump s'apprête-t-il à lancer de nouvelles frappes sur Cuba ? Les États-Unis suggèrent à leurs ressortissants de quitter l'île. A la veille du 68e anniversaire de la révolution cubaine, le président cubain martèle qu'il ne compte pas \"s'agenouiller devant l'empire\".",
+      "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/une-fois-le-premier-coup-parti-on-ne-sait-pas-comment-ca-peut-tourner-a-cuba-la-crainte-de-nouvelles-frappes-americaines_8351417.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 17:08:32 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "\"Une fois le premier coup parti, on ne sait pas comment ça peut tourner\" : à Cuba, la crainte de nouvelles frappes américaines",
+      "summary": "Donald Trump s'apprête-t-il à lancer de nouvelles frappes sur Cuba ? Les États-Unis suggèrent à leurs ressortissants de quitter l'île. A la veille du 68e anniversaire de la révolution cubaine, le président cubain martèle qu'il ne compte pas \"s'agenouiller devant l'empire\".",
+      "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/une-fois-le-premier-coup-parti-on-ne-sait-pas-comment-ca-peut-tourner-a-cuba-la-crainte-de-nouvelles-frappes-americaines_8351417.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 17:08:32 +0100",
+      "category": "France"
+    },
+    {
+      "title": "\"On ne peut plus rien nous rendre\" : un an après la mort de Léo dans l'incendie de Crans-Montana, l'impossible deuil de ses parents",
+      "summary": "Dominique et Anne-Martine Sanglard ont perdu leur fils de 21 ans dans l'incendie du bar Le Constellation, en Suisse, lors du réveillon du Nouvel An 2026. Ils racontent à franceinfo une année de douleur, de colère, mais aussi de solidarité.",
+      "link": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/on-ne-peut-plus-rien-nous-rendre-un-an-apres-la-mort-de-leo-dans-l-incendie-de-crans-montana-l-impossible-deuil-de-ses-parents_8331675.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 17:07:15 +0100",
+      "category": "France"
+    },
+    {
+      "title": "REPORTAGE. \"Je remplis la piste en une minute\" : à 82 ans, DJ Gloria fait danser les seniors en Suède",
+      "summary": "Cette octogénaire fait carton plein pour le plaisir des plus de 50 ans qui ne demandent qu'à s'apprêter et passer un moment festif. Franceinfo s'est rendu à l'une de ses soirées qui a rassemblé plus de 750 personnes.",
+      "link": "https://www.franceinfo.fr/monde/europe/reportage-je-remplis-la-piste-en-une-minute-a-82-ans-dj-gloria-fait-danser-les-seniors-en-suede_8351354.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 17:02:08 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "\"Je remplis la piste en une minute\" : à 82 ans, DJ Gloria fait danser les seniors en Suède",
+      "summary": "Cette octogénaire fait carton plein pour le plaisir des plus de 50 ans qui ne demandent qu'à s'apprêter et passer un moment festif. Franceinfo s'est rendu à l'une de ses soirées qui a rassemblé plus de 750 personnes.",
+      "link": "https://www.franceinfo.fr/monde/europe/reportage-je-remplis-la-piste-en-une-minute-a-82-ans-dj-gloria-fait-danser-les-seniors-en-suede_8351354.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 17:02:08 +0100",
+      "category": "France"
+    },
+    {
+      "title": "\"Ma mission est terminée\" : pourquoi la ministre Sabrina Roubache a rendu sa démission ?",
+      "summary": "Alors qu'un remaniement se profile pour janvier, la ministre déléguée chargée de l'Enseignement professionnel, Sabrina Roubache a décidé de quitter le gouvernement jeudi. Une démission symbolique pour les derniers vœux d'Emmanuel Macron.",
+      "link": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/ma-mission-est-terminee-pourquoi-la-ministre-sabrina-roubache-a-rendu-sa-demission_8351411.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 16:45:20 +0100",
+      "category": "La droite en France"
+    },
+    {
+      "title": "Matignon demande à l'administration fiscale de la \"bienveillance\", pour les contribuables concernés par la taxation rétroactive des indemnités de licenciement",
+      "summary": "Cette taxation, qui s'appliquera en 2027, concerne environ 40 000 personnes sur plus de 800 000 qui perçoivent une indemnité de rupture.",
+      "link": "https://www.franceinfo.fr/economie/budget/le-premier-ministre-demande-a-l-administration-fiscale-de-la-bienveillance-pour-les-contribuables-concernes-par-la-taxation-retroactive-des-indemnites-de-licenciement_8351564.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 16:42:00 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "Matignon demande à l'administration fiscale de la \"bienveillance\", pour les contribuables concernés par la taxation rétroactive des indemnités de licenciement",
+      "summary": "Cette taxation, qui s'appliquera en 2027, concerne environ 40 000 personnes sur plus de 800 000 qui perçoivent une indemnité de rupture.",
+      "link": "https://www.franceinfo.fr/economie/budget/le-premier-ministre-demande-a-l-administration-fiscale-de-la-bienveillance-pour-les-contribuables-concernes-par-la-taxation-retroactive-des-indemnites-de-licenciement_8351564.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 16:42:00 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Emploi : les CDI partagés représentent-ils une alternative aux contrats courts ?",
+      "summary": "Et si vous pouviez travailler pour plusieurs entreprises avec un seul CDI ? Figurez-vous que c'est possible avec le CDI partagé, un contrat qui séduit de plus en plus de jeunes qui cherchent à allier flexibilité et sécurité.",
+      "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/emploi-les-cdi-partages-representent-ils-une-alternative-aux-contrats-courts_8351450.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 16:36:09 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "Carburants : face aux dangers du GPL, les pompistes prêtent main-forte aux usagers dans certaines stations",
+      "summary": "Si vous roulez au GPL et que vous comptez prendre la route ce jeudi 31 décembre, trouver une pompe risque d'être compliqué. Depuis début décembre, TotalEnergies a suspendu la vente de GPL dans 250 stations, après des brûlures par le froid.",
+      "link": "https://www.franceinfo.fr/economie/automobile/carburants-face-aux-dangers-du-gpl-les-pompistes-pretent-main-forte-aux-usagers-dans-certaines-stations_8351432.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 16:30:29 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "Après différentes cyberattaques, tous les sites ouverts au public du ministère de l'Intérieur\" fermés durant trois jours \"pour effectuer les vérifications nécessaires\"",
+      "summary": "Laurent Nuñez indique jeudi qu'une \"compromission de données a été caractérisée en fin de matinée\", suite à la cyberattaque qui a touché le site France Titres. Les autres sites concernés vont être fermés durant les trois prochains jours.",
+      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 16:13:36 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Deux hommes interpellés après avoir crié \"Allah Akbar\" dans la cathédrale et une église de Strasbourg",
+      "summary": "Une équipe de déminage est sur place, après l'interpellation de l'individu jeudi. Ce dernier est connu des services de police.",
+      "link": "https://www.franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 15:56:18 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Entre petites phrases et polémiques, retour sur les neuf derniers vœux aux Français d'Emmanuel Macron",
+      "summary": "Le président de la République prononce, jeudi, ses ultimes vœux alors que son second quinquennat s'achève en 2027.",
+      "link": "https://www.franceinfo.fr/politique/emmanuel-macron/entre-petites-phrases-et-polemiques-retour-sur-les-neuf-derniers-v-ux-aux-francais-d-emmanuel-macron_8351069.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 15:53:32 +0100",
+      "category": "La droite en France"
+    },
+    {
+      "title": "Entre petites phrases et polémiques, retour sur les neuf derniers vœux aux Français d'Emmanuel Macron",
+      "summary": "Le président de la République prononce, jeudi, ses ultimes vœux alors que son second quinquennat s'achève en 2027.",
+      "link": "https://www.franceinfo.fr/politique/emmanuel-macron/entre-petites-phrases-et-polemiques-retour-sur-les-neuf-derniers-v-ux-aux-francais-d-emmanuel-macron_8351069.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 15:53:32 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Donald Trump impose 15% de droits de douane sur le cuivre à partir du 1er janvier",
+      "summary": "Les droits de douane doivent ensuite passer à 30% en 2028. Le président des Etats-Unis entend ainsi \"réduire la dépendance aux importations\".",
+      "link": "https://www.franceinfo.fr/monde/usa/droits-de-douane/donald-trump-impose-15-de-droits-de-douane-sur-le-cuivre-a-partir-du-1er-janvier_8351381.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 15:23:11 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "Emmanuel Macron, des premiers adieux à l'heure des derniers vœux",
+      "summary": "Alors qu’il souhaitait placer ses derniers vœux aux Français sous le signe du bilan, Emmanuel Macron doit composer avec le départ surprise de Sabrina Roubache, une fidèle de longue date, alors que circulaient des rumeurs de remaniement. Une démission symbolique à l’heure où la campagne présidentielle s’apprête à s’accélérer.",
+      "link": "https://www.franceinfo.fr/politique/emmanuel-macron-des-premiers-adieux-a-l-heure-des-derniers-v-ux_8351453.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 15:19:44 +0100",
+      "category": "La droite en France"
+    },
+    {
+      "title": "Emmanuel Macron, des premiers adieux à l'heure des derniers vœux",
+      "summary": "Alors qu’il souhaitait placer ses derniers vœux aux Français sous le signe du bilan, Emmanuel Macron doit composer avec le départ surprise de Sabrina Roubache, une fidèle de longue date, alors que circulaient des rumeurs de remaniement. Une démission symbolique à l’heure où la campagne présidentielle s’apprête à s’accélérer.",
+      "link": "https://www.franceinfo.fr/politique/emmanuel-macron-des-premiers-adieux-a-l-heure-des-derniers-v-ux_8351453.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 15:19:44 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve",
+      "summary": "La Russie a accusé l'Ukraine d'avoir violé la trêve entrée en vigueur pour le Nouvel An, rapportant des centaines d'attaques de drones et d'artillerie.",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-enfant-tue-dans-des-frappes-de-drones-russes-a-kharkiv-pendant-la-treve_8351393.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 15:13:52 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve",
+      "summary": "La Russie a accusé l'Ukraine d'avoir violé la trêve entrée en vigueur pour le Nouvel An, rapportant des centaines d'attaques de drones et d'artillerie.",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-enfant-tue-dans-des-frappes-de-drones-russes-a-kharkiv-pendant-la-treve_8351393.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 15:13:52 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Selon plusieurs médias, Donald Trump envisage de nouvelles frappes sur l'Iran",
+      "summary": "Après avoir rencontré Gadi Eisenkot fin décembre, le président américain avait assuré ne pas avoir l'intention de reprendre la guerre contre l'Iran. Pourtant, il projetterait de nouvelles frappes.",
+      "link": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/selon-plusieurs-medias-donald-trump-envisage-de-nouvelles-frappes-sur-l-iran_8351297.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 14:45:29 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "Selon plusieurs médias, Donald Trump envisage de nouvelles frappes sur l'Iran",
+      "summary": "Après avoir rencontré Gadi Eisenkot fin décembre, le président américain avait assuré ne pas avoir l'intention de reprendre la guerre contre l'Iran. Pourtant, il projetterait de nouvelles frappes.",
+      "link": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/selon-plusieurs-medias-donald-trump-envisage-de-nouvelles-frappes-sur-l-iran_8351297.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 14:45:29 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Deux nouvelles maladies rares seront recherchées lors du dépistage à la naissance à partir de septembre 2027",
+      "summary": "Le déficit en biotinidase et la galactosémie feront désormais partie des 18 maladies recherchées pour les enfants nés à compter du 1er septembre 2027.",
+      "link": "https://www.franceinfo.fr/sante/deux-nouvelles-maladies-rares-seront-recherchees-lors-du-depistage-a-la-naissance-a-partir-de-septembre-2027_8351267.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 14:24:23 +0100",
+      "category": "France"
+    },
+    {
+      "title": "La militante irlandaise pour les droits des personnes adoptées qui a inspiré le film \"Philomena\" est morte à 93 ans",
+      "summary": "Philomena Lee avait passé cinquante ans de sa vie à rechercher son fils qu'on lui avait enlevé.",
+      "link": "https://www.franceinfo.fr/culture/cinema/la-militante-irlandaise-pour-les-droits-des-personnes-adoptees-qui-a-inspire-le-film-philomena-est-morte-a-93-ans_8351258.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 14:15:48 +0100",
+      "category": "France"
+    },
+    {
+      "title": "Budget 2027 : la création d'un délai de carence pour que les étrangers touchent des aides est \"un appel du pied à l'extrême droite\", juge la Fédération des acteurs de la solidarité",
+      "summary": "Cette mesure \"alimente une petite musique qui est discriminatoire\", déplore Pascal Brice, président de la Fédération des acteurs de la solidarité, jeudi sur France Inter.",
+      "link": "https://www.franceinfo.fr/societe/immigration/budget-2027-la-creation-d-un-delai-de-carence-pour-que-les-etrangers-touchent-des-aides-est-un-appel-du-pied-a-l-extreme-droite-juge-la-federation-des-acteurs-de-la-solidarite_8351360.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 14:01:22 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "Hausse de 3,9% en janvier, plus de 60% en un an… Pourquoi les prix du gaz augmentent encore malgré la baisse des cours mondiaux ?",
+      "summary": "Le prix du gaz n'en finit pas d'augmenter pour des millions de Français, avec encore une hausse au 1er janvier. Cependant, grâce à un hiver plus doux et une production mondiale qui devrait augmenter, le prix pourrait enfin redescendre dans les mois qui suivent.",
+      "link": "https://www.franceinfo.fr/environnement/energie/energies-fossiles/hausse-de-3-9-en-janvier-plus-de-60-en-un-an-pourquoi-les-prix-du-gaz-augmentent-encore-malgre-la-baisse-des-cours-mondiaux_8351276.html#xtor=RSS-3-%5Beconomie%5D",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 13:45:48 +0100",
+      "category": "Économie"
+    },
+    {
+      "title": "Hausse de 3,9% en janvier, plus de 60% en un an… Pourquoi les prix du gaz augmentent encore malgré la baisse des cours mondiaux ?",
+      "summary": "Le prix du gaz n'en finit pas d'augmenter pour des millions de Français, avec encore une hausse au 1er janvier. Cependant, grâce à un hiver plus doux et une production mondiale qui devrait augmenter, le prix pourrait enfin redescendre dans les mois qui suivent.",
+      "link": "https://www.franceinfo.fr/environnement/energie/energies-fossiles/hausse-de-3-9-en-janvier-plus-de-60-en-un-an-pourquoi-les-prix-du-gaz-augmentent-encore-malgre-la-baisse-des-cours-mondiaux_8351276.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 13:45:48 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "Hausse de 3,9% en janvier, plus de 60% en un an… Pourquoi les prix du gaz augmentent encore malgré la baisse des cours mondiaux ?",
+      "summary": "Le prix du gaz n'en finit pas d'augmenter pour des millions de Français, avec encore une hausse au 1er janvier. Cependant, grâce à un hiver plus doux et une production mondiale qui devrait augmenter, le prix pourrait enfin redescendre dans les mois qui suivent.",
+      "link": "https://www.franceinfo.fr/environnement/energie/energies-fossiles/hausse-de-3-9-en-janvier-plus-de-60-en-un-an-pourquoi-les-prix-du-gaz-augmentent-encore-malgre-la-baisse-des-cours-mondiaux_8351276.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 13:45:48 +0100",
+      "category": "France"
+    },
+    {
+      "title": "REPORTAGE. \"On attend et on surveille\" : en Ukraine, des soldats proches du front espèrent que la trêve du Nouvel An sera vraiment respectée",
+      "summary": "Après une nouvelle journée d'intenses bombardements sur l'Ukraine, Kiev et Moscou observent, depuis mercredi soir, un deuxième cessez-le-feu après celui de Noël, qui a été partiellement respecté. Franceinfo a pu passer la nuit sur un poste de commandement d’une brigade d’artillerie dans la région de Kharkiv.",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-on-attend-et-on-surveille-en-ukraine-des-soldats-proches-du-front-esperent-que-la-treve-du-nouvel-an-sera-vraiment-respectee_8351162.html#xtor=RSS-3-%5Bmonde%5D",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 13:03:36 +0100",
+      "category": "Monde"
+    },
+    {
+      "title": "\"La France est toujours plus forte lorsqu'elle croit en elle-même\" : Emmanuel Macron publie une vidéo rétrospective de l'année 2026",
+      "summary": "Iran, Ukraine, visite du pape… Postée sur ses réseaux sociaux, cette vidéo est une opération de communication de l'Elysée en musique.",
+      "link": "https://www.franceinfo.fr/politique/emmanuel-macron/la-france-est-toujours-plus-forte-lorsqu-elle-croit-en-elle-meme-emmanuel-macron-publie-une-video-retrospective-de-l-annee-2026-sur-ses-reseaux-sociaux_8351234.html#xtor=RSS-3-%5Bpolitique%5D",
+      "source": "Franceinfo",
+      "published": "Thu, 31 Dec 2026 12:41:51 +0100",
+      "category": "Politique"
     },
     {
       "title": "L'Iran se dit \"prêt\" à une éventuelle reprise de la guerre avec les Etats-Unis",
@@ -186,14 +442,6 @@
       "category": "Monde"
     },
     {
-      "title": "L'Iran se dit \"prêt\" à une éventuelle reprise de la guerre avec les Etats-Unis",
-      "summary": "\"The New York Times\" et Axios affirment que le président américain a tenu une réunion sur le sujet avec ses plus proches conseillers. \"Ne nous menacez pas\", a répondu le chef de la diplomatie iranienne.",
-      "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/l-iran-se-dit-pret-a-toute-eventuelle-reprise-de-la-guerre-par-les-etats-unis_8351207.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 12:29:13 +0100",
-      "category": "France"
-    },
-    {
       "title": "La Russie et l'Ukraine ont procédé à un nouvel échange de 350 prisonniers de guerre de chaque camp",
       "summary": "Ce nouvel échange, après celui déjà intervenu mercredi, porte à 700 le nombre de soldats russes et ukrainiens rapatriés cette semaine.",
       "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-dit-avoir-de-nouveau-echange-avec-l-ukraine-350-prisonniers-de-guerre-de-chaque-camp_8351165.html#xtor=RSS-3-%5Bmonde%5D",
@@ -202,36 +450,12 @@
       "category": "Monde"
     },
     {
-      "title": "La Russie et l'Ukraine ont procédé à un nouvel échange de 350 prisonniers de guerre de chaque camp",
-      "summary": "Ce nouvel échange, après celui déjà intervenu mercredi, porte à 700 le nombre de soldats russes et ukrainiens rapatriés cette semaine.",
-      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-dit-avoir-de-nouveau-echange-avec-l-ukraine-350-prisonniers-de-guerre-de-chaque-camp_8351165.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 12:20:05 +0100",
-      "category": "France"
-    },
-    {
-      "title": "Qui pour être la nouvelle reine du circuit ? Alexander Zverev numéro un en sursis ? La saison 2027 de tennis en quatre questions",
-      "summary": "A l'aube de la nouvelle année, les joueuses et joueurs se préparent à entamer le millésime 2027, dès vendredi, avec pas mal d'interrogations sur ce que va donner cette nouvelle saison.",
-      "link": "https://www.franceinfo.fr/sports/tennis/qui-pour-etre-la-nouvelle-reine-du-circuit-alexander-zverev-numero-un-en-sursis-la-saison-2027-de-tennis-en-quatre-questions_8351093.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 12:12:09 +0100",
-      "category": "France"
-    },
-    {
       "title": "Les ventes de livres en chute libre",
       "summary": "Le livre est en crise, les ventes ont baissé de 6,2% au premier semestre.",
       "link": "https://www.franceinfo.fr/culture/livres/les-ventes-de-livres-en-chute-libre_8351210.html#xtor=RSS-3-%5Beconomie%5D",
       "source": "Franceinfo",
       "published": "Thu, 31 Dec 2026 12:05:01 +0100",
       "category": "Économie"
-    },
-    {
-      "title": "Le créateur de \"Wallace et Gromit\" parmi les personnalités distinguées par le roi Charles III d'Angleterre",
-      "summary": "Nick Park, réalisateur maître du stop motion, est adoubé à 68 ans pour sa carrière et ses œuvres caritatives.",
-      "link": "https://www.franceinfo.fr/culture/cinema/films-animation/le-createur-de-wallace-et-gromit-parmi-les-personnalites-distinguees-par-le-roi-charles-iii-d-angleterre_8351177.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 12:02:36 +0100",
-      "category": "France"
     },
     {
       "title": "En 2026, les températures ont été plus élevées que la moyenne pendant 310 jours dans l'Hexagone",
@@ -250,46 +474,6 @@
       "category": "France"
     },
     {
-      "title": "Frappes américaines à Cuba : les Etats-Unis suggèrent à leurs ressortissants de quitter l'île",
-      "summary": "\"Les citoyens américains devraient envisager de quitter Cuba\", a écrit l'ambassade américaine sur le réseau social X.",
-      "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 11:43:33 +0100",
-      "category": "France"
-    },
-    {
-      "title": "L'œil dans le rétro : 26 événements culturels qui ont marqué 2026",
-      "summary": "Du voyage à haut risque de la tapisserie de Bayeux à l'affaire Thélyson Orélien, en passant par la longue résidence parisienne de Céline Dion, reparcourez l'année culturelle écoulée : riche, secouée, joyeuse, vivante.",
-      "link": "https://www.franceinfo.fr/culture/l-il-dans-le-retro-26-evenements-culturels-qui-ont-marque-2026_8276321.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 11:40:43 +0100",
-      "category": "France"
-    },
-    {
-      "title": "En Australie, un écrivain multirécompensé accusé d'avoir utilisé l'IA générative",
-      "summary": "Retiré de plusieurs prix, Kailum Graves soutient qu'il n'aurait utilisé qu'une application de relecture grammaticale.",
-      "link": "https://www.franceinfo.fr/culture/livres/en-australie-un-ecrivain-multirecompense-accuse-d-avoir-utilise-l-ia-generative_8351048.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 11:39:29 +0100",
-      "category": "France"
-    },
-    {
-      "title": "Le site de traitement des permis de conduire temporairement suspendu après une suspicion de cyberattaque",
-      "summary": "A ce stade, aucune exfiltration de données n'a été découverte, a assuré Laurent Nuñez jeudi. Le site était de nouveau accessible en fin de matinée.",
-      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-traitement-des-permis-de-conduire-suspendu-apres-une-suspicion-de-cyberattaque_8351030.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 11:38:12 +0100",
-      "category": "France"
-    },
-    {
-      "title": "Nouvel An 2027 : 93 000 policiers et gendarmes seront mobilisés en France, annonce Laurent Nunez",
-      "summary": "L'année dernière, quelque 90 000 membres des forces de l'ordre avaient été sollicités. Le ministre de l'Intérieur a promis qu'il n'y aurait \"pas de tolérance\".",
-      "link": "https://www.franceinfo.fr/monde/nouvel-an-2026/nouvel-an-2026-93-000-policiers-et-gendarmes-mobilises-en-france-annonce-laurent-nunez-un-peu-plus-qu-en-2025_8351006.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 11:36:30 +0100",
-      "category": "Monde"
-    },
-    {
       "title": "Nouvel An 2027 : 93 000 policiers et gendarmes seront mobilisés en France, annonce Laurent Nunez",
       "summary": "L'année dernière, quelque 90 000 membres des forces de l'ordre avaient été sollicités. Le ministre de l'Intérieur a promis qu'il n'y aurait \"pas de tolérance\".",
       "link": "https://www.franceinfo.fr/monde/nouvel-an-2026/nouvel-an-2026-93-000-policiers-et-gendarmes-mobilises-en-france-annonce-laurent-nunez-un-peu-plus-qu-en-2025_8351006.html#xtor=RSS-3-[lestitres]",
@@ -304,30 +488,6 @@
       "source": "Franceinfo",
       "published": "Thu, 31 Dec 2026 11:14:34 +0100",
       "category": "Monde"
-    },
-    {
-      "title": "Un accident d'autocar fait 23 morts en Turquie, le président Recep Tayyip Erdogan promet une enquête",
-      "summary": "Le véhicule, qui transportait 45 passagers et trois membres du personnel, faisait partie d'un convoi touristique voyageant de Diyarbakir vers les villes géorgiennes de Batoumi et Tbilissi.",
-      "link": "https://www.franceinfo.fr/monde/turquie/un-accident-d-autocar-fait-23-morts-en-turquie-erdogan-promet-une-enquete_8351027.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 11:14:34 +0100",
-      "category": "France"
-    },
-    {
-      "title": "En Indonésie, un séisme de magnitude 6 s'est produit au large de l'île de Java",
-      "summary": "Le tremblement de terre a endommagé plusieurs bureaux gouvernementaux dans les localités les plus proches de l'épicentre mais aucune victime n'a été signalée, a indiqué l'agence locale de gestion des catastrophes.",
-      "link": "https://www.franceinfo.fr/environnement/catastrophes-naturelles/seismes/un-seisme-de-magnitude-6-s-est-produit-au-large-de-java-en-indonesie_8350994.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 11:12:00 +0100",
-      "category": "Monde"
-    },
-    {
-      "title": "En Indonésie, un séisme de magnitude 6 s'est produit au large de l'île de Java",
-      "summary": "Le tremblement de terre a endommagé plusieurs bureaux gouvernementaux dans les localités les plus proches de l'épicentre mais aucune victime n'a été signalée, a indiqué l'agence locale de gestion des catastrophes.",
-      "link": "https://www.franceinfo.fr/environnement/catastrophes-naturelles/seismes/un-seisme-de-magnitude-6-s-est-produit-au-large-de-java-en-indonesie_8350994.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 11:12:00 +0100",
-      "category": "France"
     },
     {
       "title": "Derniers vœux d'Emmanuel Macron : un discours à l'heure du bilan pour le président de la République",
@@ -354,44 +514,12 @@
       "category": "Économie"
     },
     {
-      "title": "Le simulateur de cotisation de l'Urssaf mis hors service, des \"vérifications en cours\" sur une possible erreur de calcul",
-      "summary": "L'organisme confirme jeudi à l'Agence Radio France que des \"vérifications sont en cours\" et précise qu'il ne s'agit pas d'une \"cyberattaque\".",
-      "link": "https://www.franceinfo.fr/economie/le-simulateur-de-cotisation-de-l-urssaf-mis-hors-service-des-verifications-en-cours-sur-une-possible-erreur-de-calcul_8351123.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 10:59:23 +0100",
-      "category": "France"
-    },
-    {
-      "title": "Tempête Eric : 56 départements désormais concernés par la vigilance orange pour \"vent\" ou \"pluie-inondation\" vendredi",
-      "summary": "Les premières rafales tempétueuses sont attendues au lever du jour sur l'ouest du pays, avec des pointes de 90 à 110 km/h dans les terres et jusqu'à 130 km/h sur les côtes bretonnes et normandes, accompagnées de fortes vagues.",
-      "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-le-vent-ou-la-pluie-inondation_8350940.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 10:41:32 +0100",
-      "category": "France"
-    },
-    {
-      "title": "\"Marcher sur la banquise ou boire un verre de champagne sous une aurore boréale\" : un réveillon hors du commun pour l'équipage de Tara Polaris",
-      "summary": "Après avoir quitté la Bretagne cet été, les 12 membres de la mission scientifique française sont prisonniers des blocs de glace, au pôle Nord. Dérivant au gré des courants, ils étudient l'écosystème marin dans un contexte de réchauffement climatique. Mais ce soir, ils ont quand même prévu de réveillonner.",
-      "link": "https://www.franceinfo.fr/sciences/marcher-sur-la-banquise-ou-boire-un-verre-de-champagne-sous-une-aurore-boreale-un-reveillon-hors-du-commun-pour-l-equipage-de-tara-polaris_8351036.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 10:29:21 +0100",
-      "category": "France"
-    },
-    {
       "title": "INFO RADIO FRANCE. Cyberattaques : le site des impôts suspendu à titre préventif jusqu'au 4 janvier",
       "summary": "Cette fermeture à titre préventif \"répond à la doctrine de précaution demandée par le Premier ministre\", précise jeudi la Direction générale des Finances publiques.",
       "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-radio-france-cyberattaques-le-site-des-impots-suspendu-a-titre-preventif-jusqu-au-4-janvier_8351087.html#xtor=RSS-3-%5Beconomie%5D",
       "source": "Franceinfo",
       "published": "Thu, 31 Dec 2026 10:25:08 +0100",
       "category": "Économie"
-    },
-    {
-      "title": "Cyberattaques : le site des impôts suspendu à titre préventif jusqu'au 4 janvier",
-      "summary": "Cette fermeture à titre préventif \"répond à la doctrine de précaution demandée par le Premier ministre\", précise jeudi la Direction générale des Finances publiques.",
-      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-radio-france-cyberattaques-le-site-des-impots-suspendu-a-titre-preventif-jusqu-au-4-janvier_8351087.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 10:25:08 +0100",
-      "category": "France"
     },
     {
       "title": "De plus en plus de pays remettent en cause la tradition des feux d’artifice tirés par les particuliers",
@@ -458,36 +586,12 @@
       "category": "Économie"
     },
     {
-      "title": "Ian Brossat se dit \"favorable à la réquisition provisoire\" du bâtiment du BHV \"par le préfet pour y faire de l'hébergement d'urgence\"",
-      "summary": "\"On ne peut pas avoir autant de gens qui dorment dehors, y compris des familles, et ne pas utiliser des bâtiments vides\", justifie le sénateur communiste, jeudi sur franceinfo. Le mythique magasin parisien a définitivement fermé dimanche.",
-      "link": "https://www.franceinfo.fr/economie/commerce/ian-brossat-se-dit-favorable-a-la-requisition-provisoire-du-batiment-du-bhv-par-le-prefet-pour-y-faire-de-l-hebergement-d-urgence_8351033.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 09:27:37 +0100",
-      "category": "France"
-    },
-    {
       "title": "Huawei jette l’éponge en Alsace et met en vente son usine 5G qui n’a jamais rien produit",
       "summary": "Le géant chinois des télécommunications, Huawei, met en vente son site industriel implanté au nord de Strasbourg. Un projet mort-né.",
       "link": "https://www.franceinfo.fr/replay-radio/le-brief-eco/huawei-jette-l-eponge-en-alsace-et-met-en-vente-son-usine-5g-qui-n-a-jamais-rien-produit_8323233.html#xtor=RSS-3-%5Beconomie%5D",
       "source": "Franceinfo",
       "published": "Thu, 31 Dec 2026 09:25:17 +0100",
       "category": "Économie"
-    },
-    {
-      "title": "Huawei jette l’éponge en Alsace et met en vente son usine 5G qui n’a jamais rien produit",
-      "summary": "Le géant chinois des télécommunications, Huawei, met en vente son site industriel implanté au nord de Strasbourg. Un projet mort-né.",
-      "link": "https://www.franceinfo.fr/replay-radio/le-brief-eco/huawei-jette-l-eponge-en-alsace-et-met-en-vente-son-usine-5g-qui-n-a-jamais-rien-produit_8323233.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 09:25:17 +0100",
-      "category": "Monde"
-    },
-    {
-      "title": "Antonio Guterres, dont le mandat à l'ONU se termine, \"a placé la barre très haut\" en matière de lutte contre le réchauffement climatique, juge le Réseau action climat",
-      "summary": "Le secrétaire général de l'ONU \"a toujours politisé les rapports scientifiques du Giec ou les différents rapports qui nous rappelaient l'urgence climatique\", salue Gaïa Febvre, porte-parole du Réseau action climat, jeudi sur France Inter.",
-      "link": "https://www.franceinfo.fr/monde/onu/antonio-guterres-dont-le-mandat-a-l-onu-se-termine-a-place-la-barre-tres-haut-en-matiere-de-lutte-contre-le-rechauffement-climatique-juge-le-reseau-action-climat_8351012.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 09:12:26 +0100",
-      "category": "Monde"
     },
     {
       "title": "Vrai ou faux. Le baromètre Ifop des personnalités préférées des Français est-il \"très orienté à l'extrême droite\", comme l'affirme LFI ?",
@@ -506,22 +610,6 @@
       "category": "Économie"
     },
     {
-      "title": "Au Japon, face à la désaffection des jeunes pour l’alcool, les géants des spiritueux misent sur les boissons non alcoolisées",
-      "summary": "Face à la baisse de la consommation d’alcool chez les jeunes Japonais, les géants des spiritueux et de la bière multiplient les recherches scientifiques pour développer des boissons alternatives.",
-      "link": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/au-japon-face-a-la-desaffection-des-jeunes-pour-l-alcool-les-geants-des-spiritueux-misent-sur-les-boissons-non-alcoolisees_8323260.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 08:33:33 +0100",
-      "category": "Monde"
-    },
-    {
-      "title": "A 11 ans, il est un possible successeur du Dalaï-lama",
-      "summary": "En Mongolie, le nouveau chef spirituel du bouddhisme vient d'être intronisé et il n'a que onze ans. Adoubé par le Dalaï-lama, il pourrait même lui succéder. Il n'en fallait pas plus pour provoquer la colère de la Chine.",
-      "link": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/a-11-ans-il-est-un-possible-successeur-du-dalai-lama_8350976.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 08:33:05 +0100",
-      "category": "Monde"
-    },
-    {
       "title": "La ministre du Numérique assure que \"l'État n'est pas dépassé\", \"une affirmation culottée\", répond un expert en cybersécurité",
       "summary": "\"On a besoin de plus d'enquêteurs cyber, on a besoin de former plus de gens au sein de la police et de la gendarmerie\", plaide Baptiste Robert, hacker éthique, jeudi sur franceinfo, alors que les piratages de sites se multiplient.",
       "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-ministre-du-numerique-assure-que-l-etat-n-est-pas-depasse-une-affirmation-culottee-repond-un-expert-en-cybersecurite_8350988.html#xtor=RSS-3-%5Beconomie%5D",
@@ -538,14 +626,6 @@
       "category": "Économie"
     },
     {
-      "title": "Ukraine/Russie : Déluge de feu avant la trêve",
-      "summary": "La trêve va-t-elle tenir entre l'Ukraine et la Russie ? Un nouveau cessez-le-feu de 48 heures est entré en vigueur mercredi 30 décembre au soir pour le Nouvel An. Un répit pour des millions d'Ukrainiens alors que les deux pays ont continué de se bombarder ces dernières heures.",
-      "link": "https://www.franceinfo.fr/replay-magazine/franceinfo/le-22h-23h-info/ukraine-russie-deluge-de-feu-avant-la-treve_8350955.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 08:08:05 +0100",
-      "category": "Monde"
-    },
-    {
       "title": "\"Moins de 5% des entreprises françaises sont couvertes\" par une assurance sur les cyberattaques, affirme une société spécialiste du secteur",
       "summary": "\"On doit constater un retard sur le marché français du taux d'équipement des entreprises face à ce risque cyber\", notamment par rapport à d'autres pays européens, observe Thomas Renaud, directeur de Stoïk, jeudi sur France Inter.",
       "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/moins-de-5-des-entreprises-francaises-sont-couvertes-par-une-assurance-sur-les-cyberattaques-affirme-une-societe-specialiste-du-secteur_8350958.html#xtor=RSS-3-%5Beconomie%5D",
@@ -554,12 +634,12 @@
       "category": "Économie"
     },
     {
-      "title": "La Grèce interdit les réseaux sociaux aux moins de 15 ans",
-      "summary": "La Grèce va interdire les réseaux sociaux pour les moins de 15 ans. Comment le pays va-t-il procéder ?",
-      "link": "https://www.franceinfo.fr/internet/reseaux-sociaux/la-grece-interdit-les-reseaux-sociaux-aux-moins-de-15-ans_8350559.html#xtor=RSS-3-%5Bmonde%5D",
+      "title": "Produits dérivés, affiches, jeux… Quand le général de Gaulle devient une icône \"hype\" au-delà de la politique",
+      "summary": "Avec les six millions d'entrées des deux films \"La Bataille de Gaulle, le général change d'image. Moins politique, il devient une figure populaire qui plaît et inspire des objets dérivés, parfois insolites.",
+      "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-produits-derives-affiches-jeux-quand-le-general-de-gaulle-devient-une-icone-hype-au-dela-de-la-politique_8323284.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 08:00:02 +0100",
-      "category": "Monde"
+      "published": "Thu, 31 Dec 2026 07:53:29 +0100",
+      "category": "France"
     },
     {
       "title": "Les textes budgétaires pour 2027 promulgués au Journal officiel, la France dotée d'un budget au 1er janvier pour la première fois depuis 2024",
@@ -568,22 +648,6 @@
       "source": "Franceinfo",
       "published": "Thu, 31 Dec 2026 07:39:13 +0100",
       "category": "Économie"
-    },
-    {
-      "title": "Les textes budgétaires pour 2027 promulgués au Journal officiel, la France dotée d'un budget au 1er janvier pour la première fois depuis 2024",
-      "summary": "En 2024 et 2025, faute de budget voté à temps, le Parlement avait dû adopter en fin d'année une loi spéciale, et les lois de finances n'avaient été promulguées qu'en février 2025 et 2026.",
-      "link": "https://www.franceinfo.fr/economie/budget/les-textes-budgetaires-pour-2027-promulgues-au-journal-officiel-la-france-sera-dotee-d-un-budget-au-1er-janvier-pour-la-premiere-fois-depuis-la-dissolution-de-2024_8350952.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 07:39:13 +0100",
-      "category": "France"
-    },
-    {
-      "title": "En Allemagne, une pétition pour interdire les feux d'artifice privés pendant le Nouvel An récolte plus de trois millions de signatures",
-      "summary": "Presque considérés comme une tradition, ces engins pyrotechniques sont jugés dangereux par le syndicat de police à l'origine de la pétition. Il réclame leur interdiction.",
-      "link": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-une-petition-pour-interdire-les-feux-d-artifice-prives-pendant-le-nouvel-an-recolte-plus-de-trois-millions-de-signatures_8350208.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 07:34:32 +0100",
-      "category": "Monde"
     },
     {
       "title": "\"Il faut qu'on retrouve une dynamique.\" : une tombola géante à Marseille a offert 65 000 euros de cadeaux pour relancer la fréquentation des magasins",
@@ -600,14 +664,6 @@
       "source": "Franceinfo",
       "published": "Thu, 31 Dec 2026 07:28:33 +0100",
       "category": "Économie"
-    },
-    {
-      "title": "Au moins 4 400 migrants sont morts ou ont disparu en mer en 2026, près de deux fois plus qu’en 2025",
-      "summary": "Selon le Haut-Commissariat des Nations unies pour les réfugiés, le nombre de migrants morts ou disparus en mer a presque doublé en un an, alors même que les arrivées en Europe diminuent.",
-      "link": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/au-moins-4-400-migrants-sont-morts-ou-ont-disparu-en-mer-en-2026-pres-de-deux-fois-plus-qu-en-2025_8314818.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 07:22:14 +0100",
-      "category": "Monde"
     },
     {
       "title": "\"On mérite de la reconnaissance\" : les données personnelles des journalistes publiées sur internet par un groupe d'ados qui veut se faire connaître",
@@ -628,33 +684,9 @@
     {
       "title": "\"Toute sa carrière a été guidée par cette idée\" : Marco Rubio, le secrétaire d'Etat américain d'origine cubaine qui rêve de renverser le régime castriste",
       "summary": "Le chef de la diplomatie américaine, dont les parents ont fui l'île en 1956, a justifié les frappes de lundi au nom de la sécurité nationale des Etats-Unis. Elles pourraient aussi lui servir à assouvir des ambitions politiques plus personnelles.",
-      "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/toute-sa-carriere-a-ete-guidee-par-cette-idee-marco-rubio-le-secretaire-d-etat-americain-d-origine-cubaine-qui-reve-de-renverser-le-regime-castriste_8349698.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 07:06:41 +0100",
-      "category": "Monde"
-    },
-    {
-      "title": "\"Toute sa carrière a été guidée par cette idée\" : Marco Rubio, le secrétaire d'Etat américain d'origine cubaine qui rêve de renverser le régime castriste",
-      "summary": "Le chef de la diplomatie américaine, dont les parents ont fui l'île en 1956, a justifié les frappes de lundi au nom de la sécurité nationale des Etats-Unis. Elles pourraient aussi lui servir à assouvir des ambitions politiques plus personnelles.",
       "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/toute-sa-carriere-a-ete-guidee-par-cette-idee-marco-rubio-le-secretaire-d-etat-americain-d-origine-cubaine-qui-reve-de-renverser-le-regime-castriste_8349698.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
       "published": "Thu, 31 Dec 2026 07:06:41 +0100",
-      "category": "France"
-    },
-    {
-      "title": "Cuba, Iran, Venezuela, Syrie… Quelles sont les opérations militaires menées par Donald Trump depuis le début de son second mandat ?",
-      "summary": "Alors qu'il affirmait lors de la campagne pour la présidentielle de 2024 qu'il \"ne déclencherait pas de guerre\", le chef d'Etat américain a engagé son pays dans une dizaine d'interventions militaires en moins de deux ans.",
-      "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-iran-venezuela-syrie-quelles-sont-les-operations-militaires-menees-par-donald-trump-depuis-le-debut-de-son-second-mandat_8348840.html#xtor=RSS-3-%5Bmonde%5D",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 07:06:14 +0100",
-      "category": "Monde"
-    },
-    {
-      "title": "\"On ne peut plus rien nous rendre\" : un an après la mort de Léo dans l'incendie de Crans-Montana, l'impossible deuil de ses parents",
-      "summary": "Dominique et Anne-Martine Sanglard ont perdu leur fils de 21 ans dans l'incendie du bar Le Constellation, en Suisse, lors du réveillon du Nouvel An 2026. Ils racontent à franceinfo une année de douleur, de colère, mais aussi de solidarité.",
-      "link": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/on-ne-peut-plus-rien-nous-rendre-un-an-apres-la-mort-de-leo-dans-l-incendie-de-crans-montana-l-impossible-deuil-de-ses-parents_8331675.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 07:05:33 +0100",
       "category": "France"
     },
     {
@@ -674,44 +706,12 @@
       "category": "France"
     },
     {
-      "title": "L'allocation journalière pour un demandeur d'asile va-t-elle vraiment être multipliée par huit à partir du 1er janvier ?",
-      "summary": "C'est ce qu'affirme un faux montage vidéo usurpant la charte graphique du magazine \"L'Express\". En réalité, aucune augmentation de cette allocation, jamais revalorisée depuis sa création en 2015, n'est prévue en 2027.",
-      "link": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-l-allocation-journaliere-pour-un-demandeur-d-asile-va-t-elle-vraiment-etre-multipliee-par-huit-a-partir-du-1er-janvier_8349767.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 07:04:13 +0100",
-      "category": "France"
-    },
-    {
-      "title": "ENQUÊTE. \"J'ai vu des gens s'effondrer en pleurs\" : des salariés dénoncent un management brutal à l'Unesco",
-      "summary": "Dirigeante de l'Unesco de 2017 à 2025, Audrey Azoulay fait face à des critiques sur les méthodes de management sous son double mandat. Une plainte pour harcèlement vise son ex-directrice de cabinet.",
-      "link": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-j-ai-vu-des-gens-s-effondrer-en-pleurs-des-salaries-denoncent-un-management-brutal-a-l-unesco_8335644.html#xtor=RSS-3-%5Beconomie%5D",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 06:59:09 +0100",
-      "category": "Économie"
-    },
-    {
-      "title": "\"J'ai vu des gens s'effondrer en pleurs\" : des salariés dénoncent un management brutal à l'Unesco",
-      "summary": "Dirigeante de l'Unesco de 2017 à 2025, Audrey Azoulay fait face à des critiques sur les méthodes de management sous son double mandat. Une plainte pour harcèlement vise son ex-directrice de cabinet.",
-      "link": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-j-ai-vu-des-gens-s-effondrer-en-pleurs-des-salaries-denoncent-un-management-brutal-a-l-unesco_8335644.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 06:59:09 +0100",
-      "category": "France"
-    },
-    {
       "title": "\"Qu'il parte vite\" : le Rassemblement national souhaite réduire le délai entre le second tour de la présidentielle et la passation de pouvoir",
       "summary": "En 2027, 18 jours sépareront le second tour de la présidentielle de la passation de pouvoir. Une période de transition jugée trop longue par le Rassemblement national, qui demande à Emmanuel Macron de quitter l'Élysée dès l'élection de son successeur.",
       "link": "https://www.franceinfo.fr/elections/qu-il-parte-vite-le-rassemblement-national-souhaite-reduire-le-delai-entre-le-second-tour-de-la-presidentielle-et-la-passation-de-pouvoir_8350523.html#xtor=RSS-3-%5Bpolitique%5D",
       "source": "Franceinfo",
       "published": "Thu, 31 Dec 2026 06:23:53 +0100",
       "category": "La droite en France"
-    },
-    {
-      "title": "David Hockney, Catherine Ringer, Nathalie Baye... Les grandes figures de la culture qui nous ont quittés en 2026",
-      "summary": "L'année écoulée a vu disparaître des personnalités marquantes du cinéma, de la chanson, de la mode, de la pensée ou de la peinture.",
-      "link": "https://www.franceinfo.fr/culture/david-hockney-catherine-ringer-nathalie-baye-les-grandes-figures-de-la-culture-qui-nous-ont-quittes-en-2026_8309343.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published": "Thu, 31 Dec 2026 06:00:02 +0100",
-      "category": "France"
     }
   ]
 }
